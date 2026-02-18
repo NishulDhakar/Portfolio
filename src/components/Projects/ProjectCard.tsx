@@ -12,7 +12,7 @@ interface ProjectCardProps {
 
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <div className="group relative flex flex-col overflow-hidden rounded-xl border border-black/5 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] backdrop-blur-sm transition-all duration-300 hover:shadow-xl">
+    <div className="group relative flex flex-col overflow-hidden rounded-xl border border-black/5 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] backdrop-blur-sm transition-all duration-300 ">
 
       {/* Image */}
       <div className="relative h-48 w-full overflow-hidden">

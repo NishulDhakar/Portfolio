@@ -33,7 +33,7 @@ export const projects: Projects[] = [
     {
         name: "Blync",
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
-        image: '/Projects/game.jpeg',
+        image: '/Projects/games.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/CognitiveGamesWeb',
         liveLink: 'https://games.nishul.dev/',
@@ -48,7 +48,7 @@ export const projects: Projects[] = [
     {
         name: "Simple Invest",
         description: "A simple investment tracker with real-time insights and automated email updates for market and watchlist stocks.",
-        image: '/Projects/invest.jpeg',
+        image: '/Projects/trade.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/Simple-Invest',
         liveLink: 'https://invest.nishul.dev/',
@@ -62,7 +62,7 @@ export const projects: Projects[] = [
     {
         name: "Job Hunting",
         description: "A job hunting platform, designed to help fresher find jobs. Built with Next.js, TypeScript, and Tailwind CSS.",
-        image: '/Projects/jobs.jpeg',
+        image: '/Projects/jobs.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/JobHunting',
         liveLink: 'https://jobshunting.vercel.app/',
@@ -75,7 +75,7 @@ export const projects: Projects[] = [
     {
         name: "PostaVid",
         description: "A video-sharing platform where users can create accounts, upload, and share videos. Uses MongoDB and ImageKit for smooth video storage and streaming.",
-        image: '/Projects/share.jpeg',
+        image: '/Projects/youtube.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/playavid',
         liveLink: 'https://playavid.vercel.app/',
