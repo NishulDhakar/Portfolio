@@ -89,8 +89,8 @@ export const projects: Projects[] = [
     {
         name: "Uni Notes",
         description: "University notes and study platform with MDX-based content and a Notion-style interface for courses, subjects, syllabus, and PYQs.",
-        image: '/Projects/notes.jpeg',
-        isCompleted: false,
+        image: '/Projects/notes.png',
+        isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/Uni-notes',
         liveLink: 'https://rgpvnotes.nishul.dev/',
         technologies: [
@@ -103,7 +103,7 @@ export const projects: Projects[] = [
     {
         name: "SchoolOS",
         description: "A comprehensive school management system that centralizes administrative and academic workflows. Manage student data, attendance, class schedules, user roles, and communications.",
-        image: '/Projects/schoolos.jpeg',
+        image: '/Projects/school.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/SchoolOS',
         liveLink: 'https://github.com/NishulDhakar/SchoolOS',
@@ -114,7 +114,7 @@ export const projects: Projects[] = [
     {
         name: "Business Buddy",
         description: "A modern landing page for Business Buddy designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
-        image: '/Projects/bb.jpeg',
+        image: '/Projects/bb.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/Business-Buddy-landing',
         liveLink: 'https://businessbuddy-jade.vercel.app/',
@@ -128,7 +128,7 @@ export const projects: Projects[] = [
     {
         name: "Arc Logistics",
         description: "A modern logistics management platform designed to streamline shipment tracking, fleet visibility, and operational workflows.",
-        image: '/Projects/arc-logistics.jpeg',
+        image: '/Projects/arc.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/ARC-logistics',
         liveLink: 'https://arc-logistics.vercel.app/',
@@ -142,7 +142,7 @@ export const projects: Projects[] = [
     {
         name: "TransNova",
         description: "A project focused on advanced translation or language solutions. Built to assist users with multilingual text processing.",
-        image: '/Projects/transnova.jpeg',
+        image: '/Projects/transnova.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/TransNova',
         liveLink: 'https://trans-nova.vercel.app/',
@@ -157,8 +157,8 @@ export const projects: Projects[] = [
     {
         name: "KitHub",
         description: "This platform helps developers save time and boost creativity with curated resources for design, development, and deployment.",
-        image: '/Projects/kithub.jpeg',
-        isCompleted: false,
+        image: '/Projects/k.png',
+        isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/KitHub',
         liveLink: 'https://kithub.nishul.dev/',
         technologies: [
@@ -171,7 +171,7 @@ export const projects: Projects[] = [
     {
         name: "Quick Pay",
         description: "A responsive mock payment app that simulates smooth, secure transactions for demos. Built with Next.js, TypeScript, Tailwind, Node.js, Express, and MongoDB.",
-        image: '/Projects/pay.jpeg',
+        image: '/Projects/q.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/QuickPay',
         liveLink: 'https://pay.nishul.dev/',
@@ -185,7 +185,7 @@ export const projects: Projects[] = [
     {
         name: "DropIthere",
         description: "Created a platform to organize content like Twitter threads and YouTube videos into custom playlists.",
-        image: '/Projects/drop1.jpeg',
+        image: '/Projects/d.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/dropithere',
         liveLink: 'https://dropithere.nishul.dev/',
@@ -199,7 +199,7 @@ export const projects: Projects[] = [
     {
         name: "Restaurant Website Template",
         description: "A modern and responsive restaurant website template designed to showcase menu items, special offers, meals, and contact details.",
-        image: '/Projects/restro.jpeg',
+        image: '/Projects/m.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/Restaurant-website-template',
         liveLink: 'https://restaurant-web-layout.netlify.app',
@@ -212,7 +212,7 @@ export const projects: Projects[] = [
     {
         name: "Typing Practice Web",
         description: "An interactive typing practice platform that helps users improve their typing speed and accuracy through engaging real-time exercises.",
-        image: '/Projects/typing.jpeg',
+        image: '/Projects/t.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/Typing-Practice-Web',
         liveLink: 'https://typing-game-lyart.vercel.app/',
@@ -225,7 +225,7 @@ export const projects: Projects[] = [
     {
         name: "DrumKit",
         description: "An interactive browser drum kit that plays sounds via keyboard key input, ideal for fun and learning JavaScript event handling.",
-        image: '/Projects/drum.jpeg',
+        image: '/Projects/d.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/DrumKit',
         liveLink: 'https://drum-kit-eight-eta.vercel.app/',
