@@ -10,7 +10,7 @@ export const HeroConfig = {
             icon: <GithubIcon />,
             url: 'https://github.com/NishulDhakar',
             name: 'GitHub',
-            previewImage: '/Socials/GitHub.webp',
+            previewImage: '/Socials/GitHub1.webp',
         },
         {
             icon: <LinkedinIcon />,
