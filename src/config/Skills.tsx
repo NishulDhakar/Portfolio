@@ -22,8 +22,25 @@ import Postman from "@/components/technologies/Postman";
 import ReactIcon from "@/components/technologies/ReactIcon";
 import TailwindCss from "@/components/technologies/TailwindCss";
 import TypeScript from "@/components/technologies/TypeScript";
-import Vercel from "@/components/technologies/Vercel";
-import Shadcn from "@/components/technologies/Shadcn";
+// import Vercel from "@/components/technologies/Vercel";
+// import Shadcn from "@/components/technologies/Shadcn";
+import Expo from "@/components/technologies/Expo";
+import Java from "@/components/technologies/Java";
+import Php from "@/components/technologies/Php";
+import Laravel from "@/components/technologies/Laravel";
+import MySQL from "@/components/technologies/MySQL";
+import FastAPI from "@/components/technologies/FastAPI";
+import NumPy from "@/components/technologies/NumPy";
+import Pandas from "@/components/technologies/Pandas";
+import LangChain from "@/components/technologies/LangChain";
+import PyTorch from "@/components/technologies/PyTorch";
+import ScikitLearn from "@/components/technologies/ScikitLearn";
+import Git from "@/components/technologies/Git";
+import Azure from "@/components/technologies/Azure";
+import Inngest from "@/components/technologies/Inngest";
+import Yfinance from "@/components/technologies/Yfinance";
+import LangGraph from "@/components/technologies/LangGraph";
+import WebSockets from "@/components/technologies/WebSockets";
 
 export type SkillItem = {
     name: string;
@@ -48,12 +65,28 @@ export const skillsConfig: SkillItem[] = [
         icon: <TypeScript />
     },
     {
+        name: "Java",
+        icon: <Java />
+    },
+    {
+        name: "PHP",
+        icon: <Php />
+    },
+    {
         name: "Python",
         icon: <Python />
     },
     {
         name: "React",
         icon: <ReactIcon />
+    },
+    {
+        name: "React Native",
+        icon: <ReactIcon />
+    },
+    {
+        name: "Expo",
+        icon: <Expo />
     },
     {
         name: "Next.js",
@@ -84,12 +117,40 @@ export const skillsConfig: SkillItem[] = [
         icon: <ExpressJs />
     },
     {
+        name: "Laravel",
+        icon: <Laravel />
+    },
+    {
+        name: "FastAPI",
+        icon: <FastAPI />
+    },
+    {
+        name: "WebSockets",
+        icon: <WebSockets />
+    },
+    {
         name: "MongoDB",
         icon: <MongoDB />
     },
     {
         name: "PostgreSQL",
         icon: <PostgreSQL />
+    },
+    {
+        name: "MySQL",
+        icon: <MySQL />
+    },
+    {
+        name: "NumPy",
+        icon: <NumPy />
+    },
+    {
+        name: "Pandas",
+        icon: <Pandas />
+    },
+    {
+        name: "yfinance",
+        icon: <Yfinance />
     },
     {
         name: "Prisma",
@@ -99,10 +160,10 @@ export const skillsConfig: SkillItem[] = [
         name: "Postman",
         icon: <Postman />
     },
-    {
-        name: "Vercel",
-        icon: <Vercel />
-    },
+    // {
+    //     name: "Vercel",
+    //     icon: <Vercel />
+    // },
     {
         name: "Netlify",
         icon: <Netlify />
@@ -116,11 +177,39 @@ export const skillsConfig: SkillItem[] = [
         icon: <NPM />
     },
     {
+        name: "LangChain",
+        icon: <LangChain />
+    },
+    {
+        name: "LangGraph",
+        icon: <LangGraph />
+    },
+    {
+        name: "PyTorch",
+        icon: <PyTorch />
+    },
+    {
+        name: "scikit-learn",
+        icon: <ScikitLearn />
+    },
+    {
+        name: "Azure",
+        icon: <Azure />
+    },
+    {
+        name: "Git",
+        icon: <Git />
+    },
+    {
+        name: "Inngest",
+        icon: <Inngest />
+    },
+    {
         name: "Framer Motion",
         icon: <Motion />
     },
-    {
-        name: "Shadcn UI",
-        icon: <Shadcn />
-    }
+    // {
+    //     name: "Shadcn UI",
+    //     icon: <Shadcn />
+    // }
 ]

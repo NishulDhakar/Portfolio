@@ -1,4 +1,4 @@
 export const headerConfig = {
-    avatar: '/assets/illustration-anime-character-rain.jpg',
-    banner: '/assets/anime-rainbow-landscape.jpg'
+    avatar: '/assets/portfolioavatar.webp',
+    banner: '/assets/banner.webp'
 }

@@ -1,11 +1,10 @@
-import { ViewTransitions } from "next-view-transitions"
+import Script from "next/script";
+import { ViewTransitions } from "next-view-transitions";
 import { ThemeProvider } from "@/components/common/ThemeProviders";
 import ReactLenis from "lenis/react";
-
 import ScrollToTop from "@/components/common/ScrollToTop";
 import { generateMetadata as getMetadata } from "@/config/Meta";
 import Footer from "@/components/landing/Footer";
-import Navbar from "@/components/landing/Navbar";
 import "./globals.css";
 
 export const metadata = getMetadata("/");
@@ -26,7 +25,20 @@ export default function RootLayout({
             backgroundPosition: "0 0",
           }}
         >
-          <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          {/* Umami Analytics */}
+          <Script
+            defer
+            src="https://cloud.umami.is/script.js"
+            data-website-id="8ac2cd61-52fb-4ab7-b3d4-c890367e1c0d"
+            strategy="afterInteractive"
+          />
+
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          >
             <ReactLenis root>
               <div className="min-h-screen flex flex-col pb-12">
                 <ScrollToTop />
