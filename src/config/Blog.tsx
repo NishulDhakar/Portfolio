@@ -19,23 +19,13 @@ export interface Blogs {
 
 export const blogs: Blogs[] = [
     {
-        slug: "https://data-structure-and-algorithm.hashnode.dev/how-sometimes-100-lines-of-code-is-much-better-than-small-code",
+        slug: "https://nishuldev.substack.com/p/how-to-fix-dark-mode-flicker-in-nextjs",
         frontmatter: {
-            title: "How Large code is better than Small Code",
-            description: "How Sometimes 100 Lines of Code is much better than Small Code",
-            image: "/blogs/blog1.webp",
-            date: "2025-05-04",
+            title: "How to Fix Dark Mode Flicker in Next.js",
+            description: "Fixing the annoying dark mode flicker in Next.js applications.",
+            image: "/blog/theme.png",
+            date: "2026-02-21",
             isPublished: true
         }
     },
-    {
-        slug: "https://instroduction-to-javascript.hashnode.dev/functions-building-blocks-of-javascript",
-        frontmatter: {
-            title: "Functions - Building Blocks of JavaScript",
-            description: "All about the functions of JavaScript that a programmer should know!",
-            image: "/blogs/blog2.webp",
-            date: "2025-02-14",
-            isPublished: true
-        }
-    }
 ]

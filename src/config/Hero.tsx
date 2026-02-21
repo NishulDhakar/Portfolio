@@ -2,6 +2,7 @@ import { GithubIcon } from "@/components/svgs/GitHub";
 import { TwitterIcon } from "@/components/svgs/Twitter";
 import { LinkedinIcon } from "@/components/svgs/Linkdedin";
 import { AtSignIcon } from "@/components/svgs/Mail";
+import { CalendarIcon } from "lucide-react";
 
 export const HeroConfig = {
     badge: '/assets/india-badge.png',
@@ -30,5 +31,11 @@ export const HeroConfig = {
             name: 'Email',
             emailDisplay: 'nishuldhakar123@gmail.com',
         },
+        {
+            icon: <CalendarIcon />,
+            url: 'https://cal.com/nishuldhakar/15min',
+            name: 'Calendar',
+            previewImage: '/Socials/Calendar.webp',
+        }
     ],
 };

@@ -30,7 +30,7 @@ export interface Projects {
 }
 
 export const projects: Projects[] = [
-    {
+        {
         name: "Blync",
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/games.png',
@@ -65,9 +65,22 @@ export const projects: Projects[] = [
         image: '/Projects/jobs.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/JobHunting',
-        liveLink: 'https://jobshunting.vercel.app/',
+        liveLink: 'https://jobs.nishul.dev/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+        {
+        name: "Visualization Dashboard",
+        description: "A comprehensive data visualization dashboard built to present complex metrics in an intuitive, interactive layout.",
+        image: '/Projects/desh.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/Visualization-Dashboard',
+        liveLink: 'https://dashboard.nishul.dev',
+        technologies: [
+            { name: "React", icon: <ReactIcon /> },
             { name: "TypeScript", icon: <TypeScript /> },
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
@@ -87,6 +100,33 @@ export const projects: Projects[] = [
         ]
     },
     {
+        name: "ToolScrolling",
+        description: "A curated platform for discovering developer and design tools with search, filtering, likes, and an admin panel.",
+        image: '/Projects/tools.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/toolscrolling',
+        liveLink: 'https://toolscrolling.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+        {
+        name: "propsoch landingpage",
+        description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
+        image: '/Projects/ps.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/propsoch',
+        liveLink: 'https://propsoch.nishul.dev/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+            { name: "Framer Motion", icon: <Motion /> },
+        ]
+    },
+        {
         name: "Uni Notes",
         description: "University notes and study platform with MDX-based content and a Notion-style interface for courses, subjects, syllabus, and PYQs.",
         image: '/Projects/notes.png',
@@ -100,18 +140,7 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
-    {
-        name: "SchoolOS",
-        description: "A comprehensive school management system that centralizes administrative and academic workflows. Manage student data, attendance, class schedules, user roles, and communications.",
-        image: '/Projects/school.png',
-        isCompleted: true,
-        gitHub: 'https://github.com/NishulDhakar/SchoolOS',
-        liveLink: 'https://github.com/NishulDhakar/SchoolOS',
-        technologies: [
-            { name: "React", icon: <ReactIcon /> },
-        ]
-    },
-    {
+        {
         name: "Business Buddy",
         description: "A modern landing page for Business Buddy designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
         image: '/Projects/bb.png',
@@ -123,6 +152,45 @@ export const projects: Projects[] = [
             { name: "TypeScript", icon: <TypeScript /> },
             { name: "Tailwind CSS", icon: <TailwindCss /> },
             { name: "Framer Motion", icon: <Motion /> },
+        ]
+    },
+    // {
+    //     name: "BiteAI",
+    //     description: "BiteAI is an advanced application designed to enhance your dietary tracking experience. Log meals and snacks to effectively achieve nutritional goals.",
+    //     image: '/Projects/b.png',
+    //     isCompleted: true,
+    //     gitHub: 'https://github.com/NishulDhakar/BiteAI',
+    //     liveLink: 'https://github.com/NishulDhakar/BiteAI',
+    //     technologies: [
+    //         { name: "React", icon: <ReactIcon /> },
+    //         { name: "TypeScript", icon: <TypeScript /> },
+    //         { name: "Tailwind CSS", icon: <TailwindCss /> },
+    //     ]
+    // },
+    // {
+    //     name: "Pokedox",
+    //     description: "A beautifully designed Pokedex application to search, filter and discover Pokemon with detailed stats.",
+    //     image: '/Projects/p.png',
+    //     isCompleted: true,
+    //     gitHub: 'https://github.com/NishulDhakar/Pokedox',
+    //     liveLink: 'https://github.com/NishulDhakar/Pokedox',
+    //     technologies: [
+    //         { name: "React", icon: <ReactIcon /> },
+    //         { name: "TypeScript", icon: <TypeScript /> },
+    //         { name: "Tailwind CSS", icon: <TailwindCss /> },
+    //     ]
+    // },
+    {
+        name: "BESong Landing Page",
+        description: "A modern, responsive landing page for BESong, designed to showcase its features and offerings with a clean UI.",
+        image: '/Projects/b.png', // Placeholder image
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/BESong-Landingpage',
+        liveLink: 'https://besong-landingpage.vercel.app/', // Placeholder live link
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
     {
@@ -168,6 +236,41 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
+       {
+        name: "SchoolOS",
+        description: "A comprehensive school management system that centralizes administrative and academic workflows. Manage student data, attendance, class schedules, user roles, and communications.",
+        image: '/Projects/school.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/SchoolOS',
+        liveLink: 'https://github.com/NishulDhakar/SchoolOS',
+        technologies: [
+            { name: "React", icon: <ReactIcon /> },
+        ]
+    },
+       {
+        name: "o8m-Labs",
+        description: "An innovative project from o8m-Labs focusing on advanced development and technical solutions.",
+        image: '/Projects/giakaa.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/o8m-Labs',
+        liveLink: 'https://o8m-labs-henna.vercel.app',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+    // {
+    //     name: "PlanYourMeal",
+    //     description: "A cross-platform meal planning Mobile app. It helps users organize meals, generate shopping lists, and maintain a balanced diet.",
+    //     image: '/Projects/m.png',
+    //     isCompleted: true,
+    //     gitHub: 'https://github.com/NishulDhakar/PlanYourMeal',
+    //     liveLink: 'https://github.com/NishulDhakar/PlanYourMeal',
+    //     technologies: [
+    //         { name: "React", icon: <ReactIcon /> },
+    //     ]
+    // },
     {
         name: "Quick Pay",
         description: "A responsive mock payment app that simulates smooth, secure transactions for demos. Built with Next.js, TypeScript, Tailwind, Node.js, Express, and MongoDB.",
@@ -196,6 +299,32 @@ export const projects: Projects[] = [
             { name: "MongoDB", icon: <MongoDB /> },
         ]
     },
+    {
+        name: "GetEvent",
+        description: "A platform to discover and manage events easily. Users can explore upcoming events, view details, and stay updated.",
+        image: '/Projects/event.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/GetEvent',
+        liveLink: 'https://get-event.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+    // {
+    //     name: "Course Selling Web",
+    //     description: "A backend for a course selling platform with two roles admin and user with different permissions.",
+    //     image: '/Projects/c.png',
+    //     isCompleted: true,
+    //     gitHub: 'https://github.com/NishulDhakar/Course-selling-backend',
+    //     liveLink: 'https://github.com/NishulDhakar/Course-selling-backend',
+    //     technologies: [
+    //         { name: "Node.js", icon: <NodeJs /> },
+    //         { name: "Express", icon: <ExpressJs /> },
+    //         { name: "MongoDB", icon: <MongoDB /> },
+    //     ]
+    // },
     {
         name: "Restaurant Website Template",
         description: "A modern and responsive restaurant website template designed to showcase menu items, special offers, meals, and contact details.",

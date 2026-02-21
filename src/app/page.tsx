@@ -18,7 +18,7 @@ export default function Home() {
       <Projects />
       <Github />
       <Skills />
-      {/* <Blog /> */}
+      <Blog />
       <Contact />
       {/* <Quote /> */}
     </Container>
