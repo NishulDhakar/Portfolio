@@ -49,7 +49,7 @@ export const projects: Projects[] = [
     {
         name: "Blync App",
         description: "A brain games app, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
-        image: '/Projects/mobile.png',
+        image: '/Projects/app.png',
         isCompleted: true,
         gitHub: 'https://github.com/NishulDhakar/blyncApp',
         liveLink: 'https://github.com/NishulDhakar/blyncApp',
