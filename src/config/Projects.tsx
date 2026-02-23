@@ -13,6 +13,7 @@ import BootStrap from "@/components/technologies/BootStrap";
 import Motion from "@/components/technologies/Motion";
 import TypeScript from "@/components/technologies/TypeScript";
 import ExpressJs from "@/components/technologies/ExpressJs";
+import Zustand from "@/components/technologies/Zustand";
 
 export interface Technology {
     name: string;
@@ -30,12 +31,12 @@ export interface Projects {
 }
 
 export const projects: Projects[] = [
-        {
-        name: "Blync",
+    {
+        name: "Blync Web",
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/games.png',
         isCompleted: true,
-        gitHub: 'https://github.com/NishulDhakar/CognitiveGamesWeb',
+        gitHub: 'https://github.com/NishulDhakar/blyncWeb',
         liveLink: 'https://games.nishul.dev/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
@@ -43,6 +44,19 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
             { name: "Framer Motion", icon: <Motion /> },
             { name: "PostgreSQL", icon: <PostgreSQL /> },
+        ]
+    },
+    {
+        name: "Blync App",
+        description: "A brain games app, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
+        image: '/Projects/mobile.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/blyncApp',
+        liveLink: 'https://github.com/NishulDhakar/blyncApp',
+        technologies: [
+            { name: "React Native", icon: <ReactIcon /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Zustand", icon: <Zustand /> },
         ]
     },
     {
@@ -72,7 +86,7 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
-        {
+    {
         name: "Visualization Dashboard",
         description: "A comprehensive data visualization dashboard built to present complex metrics in an intuitive, interactive layout.",
         image: '/Projects/desh.png',
@@ -112,7 +126,7 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
-        {
+    {
         name: "propsoch landingpage",
         description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
         image: '/Projects/ps.png',
@@ -126,7 +140,7 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
-        {
+    {
         name: "Uni Notes",
         description: "University notes and study platform with MDX-based content and a Notion-style interface for courses, subjects, syllabus, and PYQs.",
         image: '/Projects/notes.png',
@@ -140,7 +154,7 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
-        {
+    {
         name: "Business Buddy",
         description: "A modern landing page for Business Buddy designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
         image: '/Projects/bb.png',
@@ -236,7 +250,7 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
-       {
+    {
         name: "SchoolOS",
         description: "A comprehensive school management system that centralizes administrative and academic workflows. Manage student data, attendance, class schedules, user roles, and communications.",
         image: '/Projects/school.png',
@@ -247,7 +261,7 @@ export const projects: Projects[] = [
             { name: "React", icon: <ReactIcon /> },
         ]
     },
-       {
+    {
         name: "o8m-Labs",
         description: "An innovative project from o8m-Labs focusing on advanced development and technical solutions.",
         image: '/Projects/giakaa.png',

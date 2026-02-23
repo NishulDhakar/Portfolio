@@ -41,6 +41,7 @@ import Inngest from "@/components/technologies/Inngest";
 import Yfinance from "@/components/technologies/Yfinance";
 import LangGraph from "@/components/technologies/LangGraph";
 import WebSockets from "@/components/technologies/WebSockets";
+import Zustand from "@/components/technologies/Zustand";
 
 export type SkillItem = {
     name: string;
@@ -208,6 +209,10 @@ export const skillsConfig: SkillItem[] = [
         name: "Framer Motion",
         icon: <Motion />
     },
+    {
+        name: "Zustand",
+        icon: <Zustand />
+    }
     // {
     //     name: "Shadcn UI",
     //     icon: <Shadcn />
