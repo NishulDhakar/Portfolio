@@ -74,6 +74,19 @@ export const projects: Projects[] = [
         ]
     },
     {
+        name: "ShipAuth",
+        description: "A simple authentication system for multiple tech stacks.",
+        image: '/Projects/shi.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/ShipAuth',
+        liveLink: 'https://shipauth.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+    {
         name: "Job Hunting",
         description: "A job hunting platform, designed to help fresher find jobs. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/jobs.png',
@@ -168,6 +181,22 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
+
+        {
+        name: "Hotel Booking",
+        description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
+        image: '/Projects/hotel.png',
+        isCompleted: true,
+        gitHub: 'https://github.com/NishulDhakar/hotel-ui',
+        liveLink: 'https://hotel-web-mocha.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+            { name: "Framer Motion", icon: <Motion /> },
+        ]
+    },
+
     // {
     //     name: "BiteAI",
     //     description: "BiteAI is an advanced application designed to enhance your dietary tracking experience. Log meals and snacks to effectively achieve nutritional goals.",
