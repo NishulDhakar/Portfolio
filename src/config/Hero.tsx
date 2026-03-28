@@ -34,7 +34,7 @@ export const HeroConfig = {
         {
             icon: <CalendarIcon />,
             url: 'https://cal.com/nishuldhakar/15min',
-            name: 'Calendar',
+            name: 'Book a call',
             previewImage: '/Socials/Calendar.webp',
         }
     ],
