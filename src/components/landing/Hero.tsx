@@ -15,15 +15,15 @@ export default function Hero() {
         <Container className="relative z-10 rounded-2xl border p-6 sm:p-8 md-6 pt-14 sm:pt-12 bg-white/60 border-black/8 dark:bg-white/2 dark:border-white/8 opacity-100 transform-none mx-auto max-w-3xl">
             <div className="mb-4 flex items-center justify-between">
                 <div className="">
-                    <div className="flex items-center gap-2 flex-wrap">
+                    <div className="flex items-center gap-1 flex-wrap">
                         <h1 className="font-space-grotesk text-xl sm:text-2xl font-semibold text-foreground">Nishul dhakar</h1>
-                        {/* <Image
-                        src={badge}
+                        <Image
+                        src="/checkverify.svg"
                         alt="badge"
                         width={24}
                         height={24}
-                        className="h-6 w-6"
-                    /> */}
+                        className="h-5 w-5"
+                    />
                     </div>
                     <div className="h-5 overflow-hidden">
                         <p className="sm:block text-muted-foreground text-sm">Engineer • Developer • Builder</p>
@@ -44,21 +44,21 @@ export default function Hero() {
                 Tech stacks don’t scare me. I learn whatever the project needs. I like modern tools, AI, and figuring things out fast basically a professional problem solver with a keyboard.
             </p> */}
             <div className="flex flex-wrap gap-2 sm:gap-3 mb-5 sm:mb-6">
-                <Button variant={'outline'} className="px-4 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium transition-all duration-300 ease-in-out hover:scale-105">
+<Button variant={'default'} className="px-4 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium main-button transition-all duration-300 ease-in-out hover:shadow-lg hover:scale-101 dark:text-white">
                     <CV />
                     <Link href={`/resume`}>Resume / CV</Link>
                 </Button>
-                <Button variant={'default'} className="px-4 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium main-button transition-all duration-300 ease-in-out hover:shadow-lg hover:scale-105 dark:text-white">
+                <Button variant={'outline'} className="px-4 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium transition-all duration-300 ease-in-out hover:shadow-lg hover:scale-101 dark:text-white">
                     <SendIcon />
-                    <Link href={`https://cal.com/nishuldhakar`} target="_blank">Let's talk</Link>
+                    <Link href={`/projects`}>All Projects</Link>
                 </Button>
             </div>
             <div className="mt-8 sm:mb-4">
-                <p className="text-xs sm:text-sm mb-2 sm:mb-3">Me on <strong>Internet!</strong></p>
+                <p className="text-xs sm:text-sm mb-2 sm:mb-3 dark:text-foreground">Me on <strong>Internet!</strong></p>
                 <div className="flex flex-wrap gap-1.5 sm:gap-2">
                     {socialsData.map((social) => (
                         <a key={social.url} href={social.url} target="_blank">
-                            <Button variant={"outline"} className="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-sx sm:text-sm flex items-center transition-all duration-300 ease-in-out hover:shadow-lg">
+                            <Button variant={"outline"} className="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl text-sx sm:text-sm flex items-center">
                                 {social.icon}
                                 {social.name}
                             </Button>

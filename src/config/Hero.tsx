@@ -2,6 +2,7 @@ import { GithubIcon } from "@/components/svgs/GitHub";
 import { TwitterIcon } from "@/components/svgs/Twitter";
 import { LinkedinIcon } from "@/components/svgs/Linkdedin";
 import { AtSignIcon } from "@/components/svgs/Mail";
+import { TelegramIcon } from "@/components/svgs/Telegram";
 import { CalendarIcon } from "lucide-react";
 
 export const HeroConfig = {
@@ -31,11 +32,18 @@ export const HeroConfig = {
             name: 'Email',
             emailDisplay: 'nishuldhakar123@gmail.com',
         },
-        {
-            icon: <CalendarIcon />,
-            url: 'https://cal.com/nishuldhakar/15min',
-            name: 'Book a call',
-            previewImage: '/Socials/Calendar.webp',
-        }
+          {
+            icon: <TelegramIcon />,
+            url: 'https://t.me/nishuldhakar',
+            name: 'Telegram',
+            usernameDisplay: '@nishuldhakar',
+        },
+
+        // {
+        //     icon: <CalendarIcon />,
+        //     url: 'https://cal.com/nishuldhakar/15min',
+        //     name: 'Book a call',
+        //     previewImage: '/Socials/Calendar.webp',
+        // }
     ],
 };

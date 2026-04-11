@@ -9,9 +9,10 @@ import { cn } from "@/lib/utils";
 import Logo from "@/components/svgs/Logo";
 
 const navLinks = [
-  { href: "/blogs", label: "Blogs" },
+  // { href: "/blogs", label: "Blogs" },
   { href: "/projects", label: "Projects" },
-  { href: "/work-experience", label: "Experience" },
+  { href: "/books", label: "Books" },
+  { href: "/favourite", label: "Favourite" },
 ];
 
 export default function Navbar() {
@@ -29,7 +30,8 @@ export default function Navbar() {
               className="flex items-center cursor-pointer hover:opacity-80 transition-opacity"
               onClick={closeMenu}
             >
-              <Logo />
+              {/* <Logo /> */}
+              <span className="font-space-grotesk text-xl sm:text-2xl font-semibold text-foreground">Nishul</span>
             </Link>
           </div>
 

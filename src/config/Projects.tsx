@@ -12,13 +12,15 @@ import CSS from "@/components/technologies/CSS";
 import BootStrap from "@/components/technologies/BootStrap";
 import Motion from "@/components/technologies/Motion";
 import TypeScript from "@/components/technologies/TypeScript";
-import ExpressJs from "@/components/technologies/ExpressJs";
 import Zustand from "@/components/technologies/Zustand";
+import Python from "@/components/technologies/Python";
 
 export interface Technology {
     name: string;
     icon: React.ReactNode;
 }
+
+export type ProjectCategory = "web" | "mobile" | "telegram";
 
 export interface Projects {
     name: string;
@@ -28,6 +30,7 @@ export interface Projects {
     liveLink?: string;
     technologies: Technology[];
     isCompleted: boolean;
+    category: ProjectCategory;
 }
 
 export const projects: Projects[] = [
@@ -36,6 +39,7 @@ export const projects: Projects[] = [
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/games.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/blyncWeb',
         liveLink: 'https://games.nishul.dev/',
         technologies: [
@@ -46,11 +50,41 @@ export const projects: Projects[] = [
             { name: "PostgreSQL", icon: <PostgreSQL /> },
         ]
     },
+
+    {
+        name: "Auto Reaction Bot",
+        description: "A Telegram bot that automatically reacts to messages with relevant emojis based on message content.",
+        image: '/Projects/bot1.png',
+        isCompleted: true,
+        category: "telegram",
+        gitHub: 'https://github.com/NishulDhakar/Auto-Reaction-Bot',
+        liveLink: 'https://t.me/ReactionSavvyBot',
+        technologies: [
+            { name: "Python", icon: <Python /> },
+        ]
+    },
+
+        {
+        name: "ToolScrolling",
+        description: "A curated platform for discovering developer and design tools with search, filtering, likes, and an admin panel.",
+        image: '/Projects/tools.png',
+        isCompleted: true,
+        category: "web",
+        gitHub: 'https://github.com/NishulDhakar/toolscrolling',
+        liveLink: 'https://toolscrolling.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+
     {
         name: "Blync App",
         description: "A brain games app, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/app.png',
         isCompleted: true,
+        category: "mobile",
         gitHub: 'https://github.com/NishulDhakar/blyncApp',
         liveLink: 'https://github.com/NishulDhakar/blyncApp',
         technologies: [
@@ -64,6 +98,7 @@ export const projects: Projects[] = [
         description: "A simple investment tracker with real-time insights and automated email updates for market and watchlist stocks.",
         image: '/Projects/trade.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Simple-Invest',
         liveLink: 'https://invest.nishul.dev/',
         technologies: [
@@ -78,21 +113,9 @@ export const projects: Projects[] = [
         description: "A simple authentication system for multiple tech stacks.",
         image: '/Projects/shi.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/ShipAuth',
         liveLink: 'https://shipauth.vercel.app/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-        ]
-    },
-    {
-        name: "Job Hunting",
-        description: "A job hunting platform, designed to help fresher find jobs. Built with Next.js, TypeScript, and Tailwind CSS.",
-        image: '/Projects/jobs.png',
-        isCompleted: true,
-        gitHub: 'https://github.com/NishulDhakar/JobHunting',
-        liveLink: 'https://jobs.nishul.dev/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
             { name: "TypeScript", icon: <TypeScript /> },
@@ -104,6 +127,7 @@ export const projects: Projects[] = [
         description: "A comprehensive data visualization dashboard built to present complex metrics in an intuitive, interactive layout.",
         image: '/Projects/desh.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Visualization-Dashboard',
         liveLink: 'https://dashboard.nishul.dev',
         technologies: [
@@ -117,6 +141,7 @@ export const projects: Projects[] = [
         description: "A video-sharing platform where users can create accounts, upload, and share videos. Uses MongoDB and ImageKit for smooth video storage and streaming.",
         image: '/Projects/youtube.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/playavid',
         liveLink: 'https://playavid.vercel.app/',
         technologies: [
@@ -127,23 +152,11 @@ export const projects: Projects[] = [
         ]
     },
     {
-        name: "ToolScrolling",
-        description: "A curated platform for discovering developer and design tools with search, filtering, likes, and an admin panel.",
-        image: '/Projects/tools.png',
-        isCompleted: true,
-        gitHub: 'https://github.com/NishulDhakar/toolscrolling',
-        liveLink: 'https://toolscrolling.vercel.app/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-        ]
-    },
-    {
         name: "propsoch landingpage",
         description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
         image: '/Projects/ps.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/propsoch',
         liveLink: 'https://propsoch.nishul.dev/',
         technologies: [
@@ -153,11 +166,28 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
+
+        {
+        name: "Job Hunting",
+        description: "A job hunting platform, designed to help fresher find jobs. Built with Next.js, TypeScript, and Tailwind CSS.",
+        image: '/Projects/jobs.png',
+        isCompleted: true,
+        category: "web",
+        gitHub: 'https://github.com/NishulDhakar/JobHunting',
+        liveLink: 'https://jobs.nishul.dev/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+
     {
         name: "Uni Notes",
         description: "University notes and study platform with MDX-based content and a Notion-style interface for courses, subjects, syllabus, and PYQs.",
         image: '/Projects/notes.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Uni-notes',
         liveLink: 'https://rgpvnotes.nishul.dev/',
         technologies: [
@@ -172,6 +202,7 @@ export const projects: Projects[] = [
         description: "A modern landing page for Business Buddy designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
         image: '/Projects/bb.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Business-Buddy-landing',
         liveLink: 'https://businessbuddy-jade.vercel.app/',
         technologies: [
@@ -187,6 +218,7 @@ export const projects: Projects[] = [
         description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
         image: '/Projects/hotel.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/hotel-ui',
         liveLink: 'https://hotel-web-mocha.vercel.app/',
         technologies: [
@@ -228,6 +260,7 @@ export const projects: Projects[] = [
         description: "A modern, responsive landing page for BESong, designed to showcase its features and offerings with a clean UI.",
         image: '/Projects/b.png', // Placeholder image
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/BESong-Landingpage',
         liveLink: 'https://besong-landingpage.vercel.app/', // Placeholder live link
         technologies: [
@@ -241,6 +274,7 @@ export const projects: Projects[] = [
         description: "A modern logistics management platform designed to streamline shipment tracking, fleet visibility, and operational workflows.",
         image: '/Projects/arc.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/ARC-logistics',
         liveLink: 'https://arc-logistics.vercel.app/',
         technologies: [
@@ -255,6 +289,7 @@ export const projects: Projects[] = [
         description: "A project focused on advanced translation or language solutions. Built to assist users with multilingual text processing.",
         image: '/Projects/transnova.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/TransNova',
         liveLink: 'https://trans-nova.vercel.app/',
         technologies: [
@@ -270,6 +305,7 @@ export const projects: Projects[] = [
         description: "This platform helps developers save time and boost creativity with curated resources for design, development, and deployment.",
         image: '/Projects/k.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/KitHub',
         liveLink: 'https://kithub.nishul.dev/',
         technologies: [
@@ -284,6 +320,7 @@ export const projects: Projects[] = [
         description: "A comprehensive school management system that centralizes administrative and academic workflows. Manage student data, attendance, class schedules, user roles, and communications.",
         image: '/Projects/school.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/SchoolOS',
         liveLink: 'https://github.com/NishulDhakar/SchoolOS',
         technologies: [
@@ -295,6 +332,7 @@ export const projects: Projects[] = [
         description: "An innovative project from o8m-Labs focusing on advanced development and technical solutions.",
         image: '/Projects/giakaa.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/o8m-Labs',
         liveLink: 'https://o8m-labs-henna.vercel.app',
         technologies: [
@@ -303,22 +341,24 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
-    // {
-    //     name: "PlanYourMeal",
-    //     description: "A cross-platform meal planning Mobile app. It helps users organize meals, generate shopping lists, and maintain a balanced diet.",
-    //     image: '/Projects/m.png',
-    //     isCompleted: true,
-    //     gitHub: 'https://github.com/NishulDhakar/PlanYourMeal',
-    //     liveLink: 'https://github.com/NishulDhakar/PlanYourMeal',
-    //     technologies: [
-    //         { name: "React", icon: <ReactIcon /> },
-    //     ]
-    // },
+    {
+        name: "PlanYourMeal",
+        description: "A cross-platform meal planning Mobile app. It helps users organize meals, generate shopping lists, and maintain a balanced diet.",
+        image: '/Projects/meal.png',
+        isCompleted: true,
+        category: "mobile",
+        gitHub: 'https://github.com/NishulDhakar/PlanYourMeal',
+        liveLink: 'https://github.com/NishulDhakar/PlanYourMeal',
+        technologies: [
+            { name: "React", icon: <ReactIcon /> },
+        ]
+    },
     {
         name: "Quick Pay",
         description: "A responsive mock payment app that simulates smooth, secure transactions for demos. Built with Next.js, TypeScript, Tailwind, Node.js, Express, and MongoDB.",
         image: '/Projects/q.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/QuickPay',
         liveLink: 'https://pay.nishul.dev/',
         technologies: [
@@ -333,6 +373,7 @@ export const projects: Projects[] = [
         description: "Created a platform to organize content like Twitter threads and YouTube videos into custom playlists.",
         image: '/Projects/d.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/dropithere',
         liveLink: 'https://dropithere.nishul.dev/',
         technologies: [
@@ -347,6 +388,7 @@ export const projects: Projects[] = [
         description: "A platform to discover and manage events easily. Users can explore upcoming events, view details, and stay updated.",
         image: '/Projects/event.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/GetEvent',
         liveLink: 'https://get-event.vercel.app/',
         technologies: [
@@ -373,6 +415,7 @@ export const projects: Projects[] = [
         description: "A modern and responsive restaurant website template designed to showcase menu items, special offers, meals, and contact details.",
         image: '/Projects/m.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Restaurant-website-template',
         liveLink: 'https://restaurant-web-layout.netlify.app',
         technologies: [
@@ -386,6 +429,7 @@ export const projects: Projects[] = [
         description: "An interactive typing practice platform that helps users improve their typing speed and accuracy through engaging real-time exercises.",
         image: '/Projects/t.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Typing-Practice-Web',
         liveLink: 'https://typing-game-lyart.vercel.app/',
         technologies: [
@@ -399,6 +443,7 @@ export const projects: Projects[] = [
         description: "An interactive browser drum kit that plays sounds via keyboard key input, ideal for fun and learning JavaScript event handling.",
         image: '/Projects/d.png',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/DrumKit',
         liveLink: 'https://drum-kit-eight-eta.vercel.app/',
         technologies: [
@@ -412,6 +457,7 @@ export const projects: Projects[] = [
         description: "A clean, responsive frontend landing page for a fictional dog dating app, demonstrating Bootstrap design and layout skills effectively.",
         image: '/Projects/dog.jpeg',
         isCompleted: true,
+        category: "web",
         gitHub: 'https://github.com/NishulDhakar/Tindog',
         liveLink: 'https://tindog-six-ashy.vercel.app/',
         technologies: [

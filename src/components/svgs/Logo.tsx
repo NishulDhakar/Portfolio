@@ -20,7 +20,7 @@ const Logo = () => {
                 strokeWidth="1.5"
                 style={{ fontFamily: '"Dancing Script", cursive', fontWeight: 700, fontSize: '65px' }}
             >
-                tsx
+                N
             </text>
         </svg>
     );

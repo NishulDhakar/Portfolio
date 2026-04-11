@@ -1,12 +1,28 @@
+"use client";
+
+import { useState } from "react";
 import Container from "@/components/common/Container";
 import { Separator } from "@/components/ui/separator";
-import { ProjectList } from "@/components/Projects/ProjectGrid";
-import { Projects, projects } from "@/config/Projects";
+import { type Projects, type ProjectCategory, projects } from "@/config/Projects";
 import { ProjectCard } from "@/components/Projects/ProjectCard";
 
+const categories: { label: string; value: ProjectCategory | "all" }[] = [
+    { label: "All", value: "all" },
+    { label: "Web", value: "web" },
+    { label: "Mobile", value: "mobile" },
+    { label: "Telegram", value: "telegram" },
+];
+
 export default function ProjectsPage() {
+    const [activeCategory, setActiveCategory] = useState<ProjectCategory | "all">("all");
+
+    const filteredProjects =
+        activeCategory === "all"
+            ? projects
+            : projects.filter((p) => p.category === activeCategory);
+
     return (
-        <Container className="py-16 px-2 bg-background">
+        <Container className="py-16 px-2 bg-background/65">
             <div className="space-y-8">
                 {/* Header */}
                 <div className="space-y-4 text-center">
@@ -20,25 +36,74 @@ export default function ProjectsPage() {
 
                 <Separator />
 
+                {/* Category Filter Tabs */}
+                <div className="flex items-center justify-center">
+                    <div className="inline-flex items-center gap-1 rounded-full border border-black/10 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] backdrop-blur-sm p-1.5">
+                        {categories.map((cat) => {
+                            const isActive = activeCategory === cat.value;
+                            const count =
+                                cat.value === "all"
+                                    ? projects.length
+                                    : projects.filter((p) => p.category === cat.value).length;
+
+                            return (
+                                <button
+                                    key={cat.value}
+                                    onClick={() => setActiveCategory(cat.value)}
+                                    className={`
+                                        relative px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 cursor-pointer
+                                        ${
+                                            isActive
+                                                ? "bg-foreground text-background shadow-lg"
+                                                : "text-muted-foreground hover:text-foreground hover:bg-black/5 dark:hover:bg-white/5"
+                                        }
+                                    `}
+                                >
+                                    {cat.label}
+                                    <span
+                                        className={`
+                                            ml-1.5 text-xs tabular-nums transition-colors duration-300
+                                            ${isActive ? "text-background/60" : "text-muted-foreground/50"}
+                                        `}
+                                    >
+                                        {count}
+                                    </span>
+                                </button>
+                            );
+                        })}
+                    </div>
+                </div>
+
                 {/* Projects */}
                 <div className="space-y-6">
                     <div className="flex items-center justify-between">
                         <h2 className="text-2xl font-semibold">
-                            All Projects
-                            {projects.length > 0 && (
+                            {activeCategory === "all"
+                                ? "All Projects"
+                                : `${categories.find((c) => c.value === activeCategory)?.label}`}
+                            {filteredProjects.length > 0 && (
                                 <span className="text-muted-foreground ml-2 text-sm font-normal">
-                                    ({projects.length}{' '}
-                                    {projects.length === 1 ? 'project' : 'projects'})
+                                    ({filteredProjects.length}{' '}
+                                    {filteredProjects.length === 1 ? 'project' : 'projects'})
                                 </span>
                             )}
                         </h2>
                     </div>
 
-                         <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-5">
-                                   {projects.map((project: Projects) => (
-                                       <ProjectCard key={project.name} project={project} />
-                                   ))}
-                               </div>
+                    {filteredProjects.length === 0 ? (
+                        <div className="flex flex-col items-center justify-center py-20 text-center">
+                            <div className="text-4xl mb-3">🔍</div>
+                            <p className="text-muted-foreground text-sm">
+                                No projects found in this category.
+                            </p>
+                        </div>
+                    ) : (
+                        <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            {filteredProjects.map((project: Projects) => (
+                                <ProjectCard key={project.name} project={project} />
+                            ))}
+                        </div>
+                    )}
                 </div>
             </div>
         </Container>

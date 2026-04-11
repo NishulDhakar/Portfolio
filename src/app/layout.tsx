@@ -6,6 +6,7 @@ import ScrollToTop from "@/components/common/ScrollToTop";
 import { generateMetadata as getMetadata } from "@/config/Meta";
 import Footer from "@/components/landing/Footer";
 import "./globals.css";
+import Navbar from "@/components/landing/Navbar";
 
 export const metadata = getMetadata("/");
 
@@ -44,7 +45,7 @@ export default function RootLayout({
                 <ScrollToTop />
                 {/* <Navbar /> */}
                 {children}
-                <Footer />
+
               </div>
             </ReactLenis>
           </ThemeProvider>
