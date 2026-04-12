@@ -24,7 +24,7 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
         <Accordion
             type="single"
             collapsible
-            className="flex flex-col border rounded-xl p-3 pt-0 pb-0 cursor-pointer bg-white/50 dark:bg-white/3 hover:border-black/16 dark:hover:border-white/16 tranition-all duration-300 ease-in-out"
+            className="flex flex-col border rounded-xl p-3 pt-0 pb-0 cursor-pointer bg-white/50 dark:bg-white/3 hover:border-black/16 dark:hover:border-white/16 transition-all duration-10 ease-in-out"
             defaultValue="Alter Dimensions Innovations"
         >
             <div className="flex flex-col gap-4">
@@ -46,7 +46,7 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
                                     <div className="flex items-center gap-2 flex-wrap sm:gap-1 truncate text-foreground">
                                         <h3
                                             className={cn(
-                                                'text-base lg:text-base font-bold text-foreground truncate',
+                                                'text-base lg:text-base font-bold text-foreground truncate transition-colors duration-10',
                                                 experience.isBlur ? 'blur-[5px]' : 'blur-none',
                                             )}
                                         >
@@ -86,7 +86,7 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
                                         )} */}
                                     </div>
 
-                                    <p className="dark:text-foreground/60">{experience.position}</p>
+                                    <p className="text-foreground font-semibold transition-colors duration-10">{experience.position}</p>
                                 </div>
                             </div>
 

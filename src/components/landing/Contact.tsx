@@ -28,7 +28,7 @@ export default function Contact() {
                                             variant="outline"
                                             className="group px-4 sm:px-5 py-2.5 sm:py-2.5 rounded-xl text-xs sm:text-sm flex items-center gap-2 transition-all duration-10 ease-in-out hover:shadow-lg hover:scale-105 border-border/80 hover:border-foreground/30"
                                         >
-                                            <span className="transition-transform duration-300 group-hover:scale-110">
+                                            <span className="transition-transform duration-100 group-hover:scale-110">
                                                 {social.icon}
                                             </span>
                                             {social.name}
