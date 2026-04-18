@@ -96,20 +96,7 @@ export const projects: Projects[] = [
         ]
     },
 
-        {
-        name: "Blync App",
-        description: "A brain games app, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
-        image: '/Projects/app.png',
-        isCompleted: true,
-        category: "mobile",
-        gitHub: 'https://github.com/NishulDhakar/blyncApp',
-        liveLink: 'https://github.com/NishulDhakar/blyncApp',
-        technologies: [
-            { name: "React Native", icon: <ReactIcon /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Zustand", icon: <Zustand /> },
-        ]
-    },
+
 
         {
         name: "propsoch landingpage",
@@ -153,6 +140,21 @@ export const projects: Projects[] = [
             { name: "Next.js", icon: <NextJs /> },
             { name: "TypeScript", icon: <TypeScript /> },
             { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+
+            {
+        name: "Blync App",
+        description: "A brain games app, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
+        image: '/Projects/app.png',
+        isCompleted: true,
+        category: "mobile",
+        gitHub: 'https://github.com/NishulDhakar/blyncApp',
+        liveLink: 'https://github.com/NishulDhakar/blyncApp',
+        technologies: [
+            { name: "React Native", icon: <ReactIcon /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Zustand", icon: <Zustand /> },
         ]
     },
     {
