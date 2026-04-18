@@ -110,6 +110,37 @@ export const projects: Projects[] = [
             { name: "Zustand", icon: <Zustand /> },
         ]
     },
+
+        {
+        name: "propsoch landingpage",
+        description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
+        image: '/Projects/ps.png',
+        isCompleted: true,
+        category: "web",
+        gitHub: 'https://github.com/NishulDhakar/propsoch',
+        liveLink: 'https://propsoch.nishul.dev/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+            { name: "Framer Motion", icon: <Motion /> },
+        ]
+    },
+        {
+        name: "Business Buddy",
+        description: "A modern landing page for Business Buddy designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
+        image: '/Projects/bb.png',
+        isCompleted: true,
+        category: "web",
+        gitHub: 'https://github.com/NishulDhakar/Business-Buddy-landing',
+        liveLink: 'https://businessbuddy-jade.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+            { name: "Framer Motion", icon: <Motion /> },
+        ]
+    },
     {
         name: "ShipAuth",
         description: "A simple authentication system for multiple tech stacks.",
@@ -120,20 +151,6 @@ export const projects: Projects[] = [
         liveLink: 'https://shipauth.vercel.app/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-        ]
-    },
-    {
-        name: "Visualization Dashboard",
-        description: "A comprehensive data visualization dashboard built to present complex metrics in an intuitive, interactive layout.",
-        image: '/Projects/desh.png',
-        isCompleted: true,
-        category: "web",
-        gitHub: 'https://github.com/NishulDhakar/Visualization-Dashboard',
-        liveLink: 'https://dashboard.nishul.dev',
-        technologies: [
-            { name: "React", icon: <ReactIcon /> },
             { name: "TypeScript", icon: <TypeScript /> },
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
@@ -151,21 +168,6 @@ export const projects: Projects[] = [
             { name: "TypeScript", icon: <TypeScript /> },
             { name: "Tailwind CSS", icon: <TailwindCss /> },
             { name: "MongoDB", icon: <MongoDB /> },
-        ]
-    },
-    {
-        name: "propsoch landingpage",
-        description: "A modern landing page for propsoch designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
-        image: '/Projects/ps.png',
-        isCompleted: true,
-        category: "web",
-        gitHub: 'https://github.com/NishulDhakar/propsoch',
-        liveLink: 'https://propsoch.nishul.dev/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-            { name: "Framer Motion", icon: <Motion /> },
         ]
     },
 
@@ -199,19 +201,18 @@ export const projects: Projects[] = [
             { name: "Framer Motion", icon: <Motion /> },
         ]
     },
-    {
-        name: "Business Buddy",
-        description: "A modern landing page for Business Buddy designed to showcase features, benefits, and product value with smooth animations and a clean UI.",
-        image: '/Projects/bb.png',
+        {
+        name: "Visualization Dashboard",
+        description: "A comprehensive data visualization dashboard built to present complex metrics in an intuitive, interactive layout.",
+        image: '/Projects/desh.png',
         isCompleted: true,
         category: "web",
-        gitHub: 'https://github.com/NishulDhakar/Business-Buddy-landing',
-        liveLink: 'https://businessbuddy-jade.vercel.app/',
+        gitHub: 'https://github.com/NishulDhakar/Visualization-Dashboard',
+        liveLink: 'https://dashboard.nishul.dev',
         technologies: [
-            { name: "Next.js", icon: <NextJs /> },
+            { name: "React", icon: <ReactIcon /> },
             { name: "TypeScript", icon: <TypeScript /> },
             { name: "Tailwind CSS", icon: <TailwindCss /> },
-            { name: "Framer Motion", icon: <Motion /> },
         ]
     },
 
@@ -352,7 +353,7 @@ export const projects: Projects[] = [
         gitHub: 'https://github.com/NishulDhakar/PlanYourMeal',
         liveLink: 'https://github.com/NishulDhakar/PlanYourMeal',
         technologies: [
-            { name: "React", icon: <ReactIcon /> },
+            { name: "React Native", icon: <ReactIcon /> },
         ]
     },
     {
