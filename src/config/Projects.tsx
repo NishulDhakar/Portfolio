@@ -22,7 +22,7 @@ export interface Technology {
     icon: React.ReactNode;
 }
 
-export type ProjectCategory = "mobile" | "telegram" | "design" | "product";
+export type ProjectCategory = "mobile" | "telegram" | "design" | "product" | "AI Products";
 
 export interface Projects {
     name: string;
@@ -57,7 +57,7 @@ export const projects: Projects[] = [
         description: "An AI creative assistant that chats, generates images, and remembers you — built with a FastAPI backend, LangGraph agents, and a Next.js frontend.",
         image: '/Projects/pr1.png',
         isCompleted: true,
-        category: "product",
+        category: "AI Products",
         gitHub: 'https://github.com/NishulDhakar/Vizzy-v1',
         liveLink: 'https://vizzy-v1-web.vercel.app/',
         technologies: [
@@ -85,7 +85,7 @@ export const projects: Projects[] = [
         description: "Converts long X (Twitter) articles into audio format, making content consumption effortless on the go.",
         image: '/Projects/pr3.png',
         isCompleted: true,
-        category: "product",
+        category: "AI Products",
         liveLink: 'https://xarti.drova.studio/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
@@ -153,7 +153,7 @@ export const projects: Projects[] = [
         description: "A simple investment tracker with real-time insights and automated email updates for market and watchlist stocks.",
         image: '/Projects/trade.png',
         isCompleted: true,
-        category: "product",
+        category: "AI Products",
         gitHub: 'https://github.com/NishulDhakar/Simple-Invest',
         liveLink: 'https://invest.nishul.dev/',
         technologies: [
@@ -246,7 +246,7 @@ export const projects: Projects[] = [
         description: "A job hunting platform, designed to help fresher find jobs. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/jobs.png',
         isCompleted: true,
-        category: "product",
+        category: "AI Products",
         gitHub: 'https://github.com/NishulDhakar/JobHunting',
         liveLink: 'https://jobs.nishul.dev/',
         technologies: [

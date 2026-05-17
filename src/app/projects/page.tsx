@@ -10,10 +10,11 @@ type FilterValue = ProjectCategory | "all";
 
 const categories: { label: string; value: FilterValue }[] = [
     { label: "All", value: "all" },
-    { label: "Design", value: "design" },
-    { label: "Product", value: "product" },
+    { label: "Designs", value: "design" },
+    { label: "Products", value: "product" },
+     { label: "AI Products", value: "AI Products" },
     { label: "Mobile", value: "mobile" },
-    { label: "Telegram", value: "telegram" },
+    { label: "Telegram Bots", value: "telegram" },
 ];
 
 export default function ProjectsPage() {
