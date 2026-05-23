@@ -59,7 +59,7 @@ export const projects: Projects[] = [
         isCompleted: true,
         category: "AI Products",
         gitHub: 'https://github.com/NishulDhakar/Vizzy-v1',
-        liveLink: 'https://vizzy-v1-web.vercel.app/',
+        liveLink: 'https://vizzy.nishul.dev',
         technologies: [
             { name: "Python", icon: <Python /> },
             { name: "LangGraph", icon: <LangGraph /> },
