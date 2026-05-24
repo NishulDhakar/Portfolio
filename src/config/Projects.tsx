@@ -121,6 +121,8 @@ export const projects: Projects[] = [
         ]
     },
 
+    
+
     {
         name: "Auto Reaction Bot",
         description: "A Telegram bot that automatically reacts to messages with relevant emojis based on message content.",
