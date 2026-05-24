@@ -3,11 +3,17 @@ import { TwitterIcon } from "@/components/svgs/Twitter";
 import { LinkedinIcon } from "@/components/svgs/Linkdedin";
 import { AtSignIcon } from "@/components/svgs/Mail";
 import { TelegramIcon } from "@/components/svgs/Telegram";
-import { CalendarIcon } from "lucide-react";
+import { CalendarIcon, Instagram } from "lucide-react";
 
 export const HeroConfig = {
     badge: '/assets/india-badge.png',
     socialsData: [
+              {
+            icon: <AtSignIcon />,
+            url: 'mailto:nishuldhakar123@gmail.com',
+            name: 'Email',
+            emailDisplay: 'nishuldhakar123@gmail.com',
+        },
         {
             icon: <GithubIcon />,
             url: 'https://github.com/NishulDhakar',
@@ -27,10 +33,10 @@ export const HeroConfig = {
             previewImage: '/Socials/x.webp',
         },
         {
-            icon: <AtSignIcon />,
-            url: 'mailto:nishuldhakar123@gmail.com',
-            name: 'Email',
-            emailDisplay: 'nishuldhakar123@gmail.com',
+            icon: <Instagram />,
+            url: 'https://www.instagram.com/nishul.dev/',
+            name: 'Insta',
+            previewImage: '/Socials/Instagram1.webp',
         },
           {
             icon: <TelegramIcon />,

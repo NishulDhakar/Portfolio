@@ -28,13 +28,13 @@ export default function Hero() {
                         <p className="sm:block text-muted-foreground text-sm">Engineer • Developer • Builder</p>
                     </div>
                 </div>
-                <div>
+                {/* <div>
                     <ThemeToggleButton
                         className="rounded-lg border border-border/50 bg-background/80 text-foreground hover:bg-accent hover:text-accent-foreground dark:bg-white/10 dark:hover:bg-white/20"
                         blur={false}
                     />
 
-                </div>
+                </div> */}
             </div>
 
             <p className="text-sm sm:text-base text-foreground/70 leading-relaxed mb-5 sm:mb-6">
@@ -47,10 +47,10 @@ export default function Hero() {
                     <CV />
                     <Link href={`/resume`}>Resume / CV</Link>
                 </Button>
-                <Button variant={'outline'} className="px-4 transition-colors duration-10 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium hover:shadow-lg hover:scale-101 dark:text-white">
+                {/* <Button variant={'outline'} className="px-4 transition-colors duration-10 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium hover:shadow-lg hover:scale-101 dark:text-white">
                     <SendIcon />
                     <Link href={`/projects`}>All Projects</Link>
-                </Button>
+                </Button> */}
             </div>
             <div className="mt-8 sm:mb-4">
                 <p className="text-xs sm:text-sm mb-2 sm:mb-3 text-foreground transition-colors duration-10">Me on <strong>Internet!</strong></p>

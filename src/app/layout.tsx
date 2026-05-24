@@ -43,7 +43,7 @@ export default function RootLayout({
             <ReactLenis root>
               <div className="min-h-screen flex flex-col pb-12">
                 <ScrollToTop />
-                {/* <Navbar /> */}
+                <Navbar />
                 {children}
 
               </div>

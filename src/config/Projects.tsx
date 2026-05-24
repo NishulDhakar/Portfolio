@@ -80,31 +80,18 @@ export const projects: Projects[] = [
             { name: "Next.js", icon: <NextJs /> },
         ]
     },
-    {
-        name: "Xarti",
-        description: "Converts long X (Twitter) articles into audio format, making content consumption effortless on the go.",
-        image: '/Projects/pr3.png',
-        isCompleted: true,
-        category: "AI Products",
-        liveLink: 'https://xarti.drova.studio/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-        ]
-    },
-    {
-        name: "Brahmand",
-        description: "A space tourism landing page concept with immersive visuals and smooth animations, exploring the future of interplanetary travel.",
-        image: '/Projects/pr4.png',
-        isCompleted: true,
-        category: "design",
-        gitHub: 'https://github.com/NishulDhakar/Brahmand',
-        liveLink: 'https://brahmand-opal.vercel.app/',
-        technologies: [
-            { name: "React", icon: <ReactIcon /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-        ]
-    },
+    // {
+    //     name: "Xarti",
+    //     description: "Converts long X (Twitter) articles into audio format, making content consumption effortless on the go.",
+    //     image: '/Projects/pr3.png',
+    //     isCompleted: true,
+    //     category: "AI Products",
+    //     liveLink: 'https://xarti.drova.studio/',
+    //     technologies: [
+    //         { name: "Next.js", icon: <NextJs /> },
+    //     ]
+    // },
+
     {
         name: "Agency Landing Page",
         description: "A sleek and modern agency website landing page designed to highlight services, portfolio, and contact information.",
@@ -112,6 +99,21 @@ export const projects: Projects[] = [
         isCompleted: true,
         category: "design",
         liveLink: 'https://agency-landingpage-df2n.vercel.app/',
+        technologies: [
+            { name: "React", icon: <ReactIcon /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+
+        {
+        name: "Brahmand",
+        description: "A space tourism landing page concept with immersive visuals and smooth animations, exploring the future of interplanetary travel.",
+        image: '/Projects/pr4.png',
+        isCompleted: true,
+        category: "design",
+        gitHub: 'https://github.com/NishulDhakar/Brahmand',
+        liveLink: 'https://brahmand-opal.vercel.app/',
         technologies: [
             { name: "React", icon: <ReactIcon /> },
             { name: "TypeScript", icon: <TypeScript /> },

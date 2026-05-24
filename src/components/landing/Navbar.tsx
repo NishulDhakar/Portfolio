@@ -11,8 +11,9 @@ import Logo from "@/components/svgs/Logo";
 const navLinks = [
   // { href: "/blogs", label: "Blogs" },
   { href: "/projects", label: "Projects" },
-  { href: "/books", label: "Books" },
-  { href: "/favourite", label: "Favourite" },
+  { href: "/about", label: "About" },
+  // { href: "/books", label: "Books" },
+  // { href: "/favourite", label: "Favourite" },
 ];
 
 export default function Navbar() {
