@@ -9,9 +9,10 @@ import { cn } from "@/lib/utils";
 import Logo from "@/components/svgs/Logo";
 
 const navLinks = [
-  // { href: "/blogs", label: "Blogs" },
-  { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
+  { href: "/projects", label: "Projects" },
+  { href: "/blogs", label: "Blogs" },
+  { href: "/prompts", label: "Prompts" },
   // { href: "/books", label: "Books" },
   // { href: "/favourite", label: "Favourite" },
 ];
@@ -103,7 +104,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile menu panel */}
-        <AnimatePresence>
+        <AnimatePresence mode="popLayout">
           {menuOpen && (
             <motion.div
               initial={{ height: 0, opacity: 0 }}
