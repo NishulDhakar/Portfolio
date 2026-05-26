@@ -42,7 +42,7 @@ const CATEGORY_COLORS: Record<PromptCategory, string> = {
   Other: "bg-zinc-500/10 text-zinc-600 dark:text-zinc-400 border-zinc-500/20",
 };
 
-const ADMIN_PASSWORD = "nishul2024";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
 
 /* ──────────────────────────────────────────────
    Section editor inside the form
