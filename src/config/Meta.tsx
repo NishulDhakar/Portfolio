@@ -13,7 +13,7 @@ export const siteConfig = {
     title: "Portfolio",
     description: "Personal Portfolio of Nishul Dhakar",
     url: process.env.NEXT_PUBLIC_URL || 'http://localhost:3000',
-    image: '/meta/opengraph-image.webp', // Keeping default or need to update if user has one
+    image: '/meta/og-hero.webp', // Keeping default or need to update if user has one
     author: {
         name: 'Nishul Dhakar',
         twitter: "@NishulDhakar",
@@ -46,7 +46,7 @@ export const pageMetaData: Record<string, PageMeta> = {
             'web development',
             'projects',
         ],
-        image: '/meta/hero.webp',
+        image: '/meta/og-hero.webp',
         twitterCard: 'summary_large_image',
     }
 }

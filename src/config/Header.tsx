@@ -1,4 +1,4 @@
 export const headerConfig = {
     avatar: '/assets/portfolioavatar.webp',
-    banner: '/assets/banner.webp'
+    banner: '/assets/banner.webp',
 }
