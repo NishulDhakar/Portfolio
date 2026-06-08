@@ -164,7 +164,7 @@ export const projects: Projects[] = [
         isCompleted: true,
         category: "telegram",
         gitHub: 'https://github.com/NishulDhakar/Auto-forward-bot',
-        liveLink: 'https://t.me/Auto_Forwarder_Official_Bot?start=_tgr_pjYBnE0zNGZl',
+        liveLink: 'https://t.me/Auto_Forwarder_Official_Bot',
         technologies: [
             { name: "Python", icon: <Python /> },
         ]
@@ -176,7 +176,7 @@ export const projects: Projects[] = [
         isCompleted: true,
         category: "telegram",
         gitHub: 'https://github.com/NishulDhakar/Auto-approve-bot',
-        liveLink: 'https://t.me/Auto_request_accept_pro_bot?start=_tgr_C4GulsxkZGZl',
+        liveLink: 'https://t.me/Auto_request_accept_pro_bot',
         technologies: [
             { name: "Python", icon: <Python /> },
         ]
@@ -188,7 +188,7 @@ export const projects: Projects[] = [
         isCompleted: true,
         category: "telegram",
         gitHub: 'https://github.com/NishulDhakar/Auto-Reaction-Bot',
-        liveLink: 'https://t.me/ReactionSavvyBot?start=_tgr_AzA7VAhiMWE1',
+        liveLink: 'https://t.me/ReactionSavvyBot',
         technologies: [
             { name: "Python", icon: <Python /> },
         ]
