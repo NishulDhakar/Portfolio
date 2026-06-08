@@ -69,6 +69,39 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
+
+            {
+        name: "ToolScrolling",
+        description: "A curated platform for discovering developer and design tools with search, filtering, likes, and an admin panel.",
+        image: '/Projects/tools.png',
+        isCompleted: true,
+        category: "product",
+        gitHub: 'https://github.com/NishulDhakar/toolscrolling',
+        liveLink: 'https://toolscrolling.vercel.app/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+        ]
+    },
+
+
+        {
+        name: "Simple Invest",
+        description: "A simple investment tracker with real-time insights and automated email updates for market and watchlist stocks.",
+        image: '/Projects/trade.png',
+        isCompleted: true,
+        category: "AI Products",
+        gitHub: 'https://github.com/NishulDhakar/Simple-Invest',
+        liveLink: 'https://invest.nishul.dev/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+            { name: "MongoDB", icon: <MongoDB /> },
+        ]
+    },
+
     {
         name: "Photo Studio",
         description: "A modern landing page for photo studios, showcasing services, galleries, and booking with a clean and elegant design.",
@@ -80,6 +113,7 @@ export const projects: Projects[] = [
             { name: "Next.js", icon: <NextJs /> },
         ]
     },
+
     // {
     //     name: "Xarti",
     //     description: "Converts long X (Twitter) articles into audio format, making content consumption effortless on the go.",
@@ -124,49 +158,42 @@ export const projects: Projects[] = [
     
 
     {
+        name: "Auto Forward Bot",
+        description: "A professional Telegram bot designed to automatically forward messages from channels or chats to specified destinations with support for customizable message filtering, keyword rules, and template formatting.",
+        image: '/Projects/forward.jpg',
+        isCompleted: true,
+        category: "telegram",
+        gitHub: 'https://github.com/NishulDhakar/Auto-forward-bot',
+        liveLink: 'https://t.me/Auto_Forwarder_Official_Bot?start=_tgr_pjYBnE0zNGZl',
+        technologies: [
+            { name: "Python", icon: <Python /> },
+        ]
+    },
+    {
+        name: "Auto Approve Bot",
+        description: "A specialized Telegram bot that automatically processes and approves joining requests for channels or groups, enabling instant and friction-free user onboarding.",
+        image: '/Projects/approve.jpg',
+        isCompleted: true,
+        category: "telegram",
+        gitHub: 'https://github.com/NishulDhakar/Auto-approve-bot',
+        liveLink: 'https://t.me/Auto_request_accept_pro_bot?start=_tgr_C4GulsxkZGZl',
+        technologies: [
+            { name: "Python", icon: <Python /> },
+        ]
+    },
+    {
         name: "Auto Reaction Bot",
-        description: "A Telegram bot that automatically reacts to messages with relevant emojis based on message content.",
-        image: '/Projects/reactionbot.png',
+        description: "An interactive Telegram bot that automatically appends pre-configured emoji reactions to new messages in channels or groups to drive higher engagement and activity.",
+        image: '/Projects/reaction.jpg',
         isCompleted: true,
         category: "telegram",
         gitHub: 'https://github.com/NishulDhakar/Auto-Reaction-Bot',
-        liveLink: 'https://t.me/ReactionSavvyBot',
+        liveLink: 'https://t.me/ReactionSavvyBot?start=_tgr_AzA7VAhiMWE1',
         technologies: [
             { name: "Python", icon: <Python /> },
         ]
     },
 
-        {
-        name: "ToolScrolling",
-        description: "A curated platform for discovering developer and design tools with search, filtering, likes, and an admin panel.",
-        image: '/Projects/tools.png',
-        isCompleted: true,
-        category: "product",
-        gitHub: 'https://github.com/NishulDhakar/toolscrolling',
-        liveLink: 'https://toolscrolling.vercel.app/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-        ]
-    },
-
-
-    {
-        name: "Simple Invest",
-        description: "A simple investment tracker with real-time insights and automated email updates for market and watchlist stocks.",
-        image: '/Projects/trade.png',
-        isCompleted: true,
-        category: "AI Products",
-        gitHub: 'https://github.com/NishulDhakar/Simple-Invest',
-        liveLink: 'https://invest.nishul.dev/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-            { name: "MongoDB", icon: <MongoDB /> },
-        ]
-    },
 
 
 
