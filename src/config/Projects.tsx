@@ -16,6 +16,10 @@ import Zustand from "@/components/technologies/Zustand";
 import Python from "@/components/technologies/Python";
 import LangGraph from "@/components/technologies/LangGraph";
 import FastAPI from "@/components/technologies/FastAPI";
+import Git from "@/components/technologies/Git";
+import OpenAi from "@/components/technologies/OpenAi";
+import { Terminal, Code } from "lucide-react";
+
 
 export interface Technology {
     name: string;
@@ -36,7 +40,38 @@ export interface Projects {
 }
 
 export const projects: Projects[] = [
-        {
+
+{
+    name: "Drova Studio",
+    description: "Create marketing videos 10× faster with AI avatars, AI UGC creators, voice cloning, and automated content generation designed for creators, startups, and brands.",
+    image: "/Projects/drova.jpg",
+    isCompleted: false,
+    category: "AI Products",
+    gitHub: "https://github.com/NishulDhakar/Drova-Studio",
+    liveLink: "https://drova.studio",
+    technologies: [
+        { name: "Next.js", icon: <NextJs /> },
+        { name: "TypeScript", icon: <TypeScript /> },
+        { name: "Tailwind CSS", icon: <TailwindCss /> },
+        { name: "PostgreSQL", icon: <PostgreSQL /> },
+    ]
+},
+{
+    name: "Shell",
+    description: "A lightweight Python shell engine built for learning command parsing, process execution, and shell behavior through a simple and extensible terminal environment.",
+    image: "/Projects/shell.png",
+    isCompleted: false,
+    category: "product",
+    gitHub: "https://github.com/NishulDhakar/Shell",
+    liveLink: "",
+    technologies: [
+        { name: "Python", icon: <Python /> },
+        { name: "CLI", icon: <Terminal /> },
+        { name: "OOP", icon: <Code /> },
+        { name: "Git", icon: <Git /> },
+    ]
+},
+    {
         name: "Blync Web",
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/games.png',
@@ -69,6 +104,21 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
+
+    {
+    name: "Bots Store",
+    description: "Access multiple AI bots in one place. Discover, compare, and choose the best bot for your specific use case, from content creation and coding to research and productivity.",
+    image: "/Projects/gallery.png",
+    isCompleted: true,
+    category: "telegram",
+    gitHub: "https://github.com/NishulDhakar/Telegram-Bots-Store",
+    liveLink: "https://bots.drova.studio",
+    technologies: [
+        { name: "Next.js", icon: <NextJs /> },
+        { name: "TypeScript", icon: <TypeScript /> },
+        { name: "Tailwind CSS", icon: <TailwindCss /> },
+    ]
+},
 
             {
         name: "ToolScrolling",
