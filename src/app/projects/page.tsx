@@ -1,141 +1,153 @@
 "use client";
 
-import { useState } from "react";
-import Container from "@/components/common/Container";
-import { Separator } from "@/components/ui/separator";
-import { type Projects, type ProjectCategory, projects } from "@/config/Projects";
+import { useState, useEffect } from "react";
+import { projects } from "@/config/Projects";
 import { ProjectCard } from "@/components/Projects/ProjectCard";
+import { ProjectWireframeCard } from "@/components/Projects/ProjectWireframeCard";
 
-type FilterValue = ProjectCategory | "all";
+// Grouping logic based on target categories
+const workingOn = projects.filter((p) => !p.isCompleted);
+const products = projects.filter(
+    (p) => p.isCompleted && (p.category === "product" || p.category === "AI Products")
+);
+const designs = projects.filter((p) => p.isCompleted && p.category === "design");
+const mobile = projects.filter((p) => p.isCompleted && p.category === "mobile");
+const telegram = projects.filter((p) => p.isCompleted && p.category === "telegram");
+const funProjects = projects.filter((p) => p.isCompleted && p.category === "fun-projects");
 
-const categories: { label: string; value: FilterValue }[] = [
-    { label: "All", value: "all" },
-    { label: "Designs", value: "design" },
-    { label: "Products", value: "product" },
-     { label: "AI Products", value: "AI Products" },
-    { label: "Mobile", value: "mobile" },
-    { label: "Telegram Bots", value: "telegram" },
+const sections = [
+    { id: "working-on", label: "Working on", items: workingOn },
+    { id: "products", label: "Products", items: products },
+    { id: "designs", label: "Design & Landing Pages", items: designs },
+    { id: "telegram", label: "Telegram Bots", items: telegram },
+    { id: "fun-projects", label: "Fun Projects", items: funProjects },
+    { id: "mobile", label: "Mobile", items: mobile },
 ];
 
 export default function ProjectsPage() {
-    const [activeCategory, setActiveCategory] = useState<FilterValue>("all");
+    const [isWireframe, setIsWireframe] = useState(false);
+    const [activeSection, setActiveSection] = useState("working-on");
 
-    const filteredProjects =
-        activeCategory === "all"
-            ? projects
-            : projects.filter((p) => p.category === activeCategory);
+    // Track active section on scroll to highlight in sidebar
+    useEffect(() => {
+        const handleScroll = () => {
+            const scrollPosition = window.scrollY + 180;
+            for (const section of sections) {
+                const el = document.getElementById(section.id);
+                if (el) {
+                    const top = el.offsetTop;
+                    const height = el.offsetHeight;
+                    if (scrollPosition >= top && scrollPosition < top + height) {
+                        setActiveSection(section.id);
+                        break;
+                    }
+                }
+            }
+        };
 
-    function getCount(value: FilterValue) {
-        if (value === "all") return projects.length;
-        return projects.filter((p) => p.category === value).length;
-    }
+        window.addEventListener("scroll", handleScroll);
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, []);
+
+    const scrollToSection = (id: string) => {
+        const el = document.getElementById(id);
+        if (el) {
+            const offset = 100; // offset for sticky header/navbar
+            const bodyRect = document.body.getBoundingClientRect().top;
+            const elementRect = el.getBoundingClientRect().top;
+            const elementPosition = elementRect - bodyRect;
+            const offsetPosition = elementPosition - offset;
+
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: "smooth"
+            });
+            setActiveSection(id);
+        }
+    };
 
     return (
-        <Container className="py-12 sm:py-16 px-4 sm:px-2 bg-background/65">
-            <div className="space-y-6 sm:space-y-8">
-                {/* Header */}
-                <div className="space-y-3 text-center">
-                    <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-                        Projects
-                    </h1>
-                    <p className="text-muted-foreground mx-auto max-w-2xl text-base sm:text-lg">
-                        My projects and work across different technologies and domains.
-                    </p>
-                </div>
-
-                <Separator />
-
-                {/* Category Filter Tabs — 3-col grid on mobile, single row on sm+ */}
-                <div className="w-full">
-                    {/* Mobile: 3-column grid */}
-                    <div className="grid grid-cols-3 gap-2 sm:hidden">
-                        {categories.map((cat) => {
-                            const isActive = activeCategory === cat.value;
-                            const count = getCount(cat.value);
-                            return (
-                                <button
-                                    key={cat.value}
-                                    onClick={() => setActiveCategory(cat.value)}
-                                    className={`
-                                        flex flex-col items-center justify-center gap-0.5 px-2 py-2 rounded-xl text-xs font-medium transition-all duration-300 cursor-pointer border
-                                        ${
-                                            isActive
-                                                ? "bg-foreground text-background shadow-lg border-transparent"
-                                                : "text-muted-foreground border-black/10 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] hover:text-foreground hover:bg-black/5 dark:hover:bg-white/5"
-                                        }
-                                    `}
-                                >
-                                    <span className="truncate w-full text-center leading-tight">{cat.label}</span>
-                                    <span className={`text-[10px] tabular-nums ${isActive ? "text-background/60" : "text-muted-foreground/50"}`}>
-                                        {count}
-                                    </span>
-                                </button>
-                            );
-                        })}
-                    </div>
-
-                    {/* sm+: single pill row */}
-                    <div className="hidden sm:flex items-center justify-center">
-                        <div className="inline-flex items-center gap-1 rounded-full border border-black/10 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] backdrop-blur-sm p-1.5">
-                            {categories.map((cat) => {
-                                const isActive = activeCategory === cat.value;
-                                const count = getCount(cat.value);
-                                return (
-                                    <button
-                                        key={cat.value}
-                                        onClick={() => setActiveCategory(cat.value)}
-                                        className={`
-                                            relative whitespace-nowrap px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 cursor-pointer
-                                            ${
-                                                isActive
-                                                    ? "bg-foreground text-background shadow-lg"
-                                                    : "text-muted-foreground hover:text-foreground hover:bg-black/5 dark:hover:bg-white/5"
-                                            }
-                                        `}
-                                    >
-                                        {cat.label}
-                                        <span className={`ml-1.5 text-xs tabular-nums transition-colors duration-300 ${isActive ? "text-background/60" : "text-muted-foreground/50"}`}>
-                                            {count}
-                                        </span>
-                                    </button>
-                                );
-                            })}
-                        </div>
-                    </div>
-                </div>
-
-                {/* Projects */}
-                <div className="space-y-4 sm:space-y-6">
-                    <div className="flex items-center justify-between flex-wrap gap-2">
-                        <h2 className="text-xl sm:text-2xl font-semibold">
-                            {activeCategory === "all"
-                                ? "All Projects"
-                                : `${categories.find((c) => c.value === activeCategory)?.label}`}
-                            {filteredProjects.length > 0 && (
-                                <span className="text-muted-foreground ml-2 text-sm font-normal">
-                                    ({filteredProjects.length}{' '}
-                                    {filteredProjects.length === 1 ? 'project' : 'projects'})
-                                </span>
-                            )}
-                        </h2>
-                    </div>
-
-                    {filteredProjects.length === 0 ? (
-                        <div className="flex flex-col items-center justify-center py-20 text-center">
-                            <div className="text-4xl mb-3">🔍</div>
-                            <p className="text-muted-foreground text-sm">
-                                No projects found in this category.
+        <div className={`relative w-full min-h-screen transition-all duration-500 ${
+            isWireframe ? "bg-sketchy-grid text-foreground font-wireframe dark:[--color-border-grid:rgba(255,255,255,0.06)]" : "bg-transparent text-foreground"
+        }`}>
+            <div className="container mx-auto max-w-6xl py-12 sm:py-16 px-4 sm:px-6">
+                <div className="space-y-8">
+                    {/* Header and Toggle Block */}
+                    <div className="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-dashed border-foreground/10 pb-8">
+                        <div className="space-y-3 text-center md:text-left">
+                            <h1 className={`text-4xl sm:text-5xl font-extrabold tracking-tight transition-all duration-300 ${
+                                isWireframe ? "font-wireframe text-foreground lowercase" : ""
+                            }`}>
+                                {isWireframe ? "all projecrts" : "Projects"}
+                            </h1>
+                            <p className={`max-w-xl text-sm sm:text-base text-muted-foreground transition-all duration-300 ${
+                                isWireframe ? "font-wireframe text-foreground/80" : ""
+                            }`}>
+                                {isWireframe 
+                                    ? "[ wireframe / mockup targeting view active ]" 
+                                    : "My projects and work across different technologies and domains."}
                             </p>
                         </div>
-                    ) : (
-                        <div className="mt-2 sm:mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
-                            {filteredProjects.map((project: Projects) => (
-                                <ProjectCard key={project.name} project={project} />
+
+                        {/* Wireframe View Toggle */}
+                        {/* <button
+                            onClick={() => setIsWireframe(!isWireframe)}
+                            className={`flex items-center gap-3 px-4 py-2 cursor-pointer transition-all duration-300 ${
+                                isWireframe 
+                                    ? "border-sketchy-lg bg-amber-100 dark:bg-amber-950/20 text-foreground font-wireframe text-sm font-bold" 
+                                    : "rounded-full border border-black/10 dark:border-white/10 bg-white/60 dark:bg-white/[0.03] text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5 shadow-sm"
+                            }`}
+                        >
+                            <span>{isWireframe ? "Standard Mode" : "Wireframe Mode"}</span>
+                            <div className={`relative w-8 h-4 rounded-full transition-colors duration-300 ${
+                                isWireframe ? "border border-foreground bg-foreground/10" : "bg-black/15 dark:bg-white/15"
+                            }`}>
+                                <span className={`absolute top-0.5 left-0.5 w-3 h-3 rounded-full transition-transform duration-300 ${
+                                    isWireframe ? "translate-x-4 bg-foreground" : "bg-muted-foreground"
+                                }`} />
+                            </div>
+                        </button> */}
+                    </div>
+
+                    {/* Layout with sticky sidebar outline and main grid */}
+                    <div className="flex flex-col lg:flex-row gap-8 items-start">
+                        {/* Main Grid Content */}
+                        <div className="flex-1 w-full space-y-12 sm:space-y-16">
+                            {sections.map((section) => (
+                                <section
+                                    key={section.id}
+                                    id={section.id}
+                                    className="scroll-mt-28 space-y-4 sm:space-y-6"
+                                >
+                                    <div className="flex items-center gap-4">
+                                        <h2 className={`text-xl sm:text-2xl font-bold tracking-tight text-foreground transition-all duration-300 ${
+                                            isWireframe ? "font-wireframe border-b border-dashed border-foreground/45 pb-1 lowercase" : ""
+                                        }`}>
+                                            {isWireframe ? `## ${section.label.toLowerCase()}` : section.label}
+                                            <span className={`ml-2 text-xs font-normal text-muted-foreground ${
+                                                isWireframe ? "font-wireframe text-foreground/75" : ""
+                                            }`}>
+                                                ({section.items.length} {section.items.length === 1 ? 'project' : 'projects'})
+                                            </span>
+                                        </h2>
+                                        <div className={`flex-1 border-t border-dashed border-foreground/10 ${isWireframe ? "border-foreground/30" : ""}`} />
+                                    </div>
+
+                                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                                        {section.items.map((project) => (
+                                            isWireframe ? (
+                                                <ProjectWireframeCard key={project.name} project={project} />
+                                            ) : (
+                                                <ProjectCard key={project.name} project={project} />
+                                            )
+                                        ))}
+                                    </div>
+                                </section>
                             ))}
                         </div>
-                    )}
+                    </div>
                 </div>
             </div>
-        </Container>
+        </div>
     );
 }

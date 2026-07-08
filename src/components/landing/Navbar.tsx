@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import Logo from "@/components/svgs/Logo";
 
 const navLinks = [
-  { href: "/about", label: "About" },
+  // { href: "/about", label: "About" },
   { href: "/projects", label: "Projects" },
   { href: "/blogs", label: "Blogs" },
   // { href: "/prompts", label: "Prompts" },

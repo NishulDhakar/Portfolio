@@ -19,6 +19,16 @@ export interface Blogs {
 
 export const blogs: Blogs[] = [
     {
+        slug: "https://medium.com/@nishuldhakar/game-based-aptitude-overview-8a160ad8a3f7",
+        frontmatter: {
+            title: "Game-Based Aptitude Overview",
+            description: "A comprehensive guide to understanding game-based cognitive assessments used by companies like Capgemini and Cognizant.",
+            image: "/blog/games.png",
+            date: "2026-07-08",
+            isPublished: true
+        }
+    },
+    {
         slug: "https://nishuldev.substack.com/p/how-to-fix-dark-mode-flicker-in-nextjs",
         frontmatter: {
             title: "How to Fix Dark Mode Flicker in Next.js",
