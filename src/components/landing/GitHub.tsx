@@ -1,10 +1,9 @@
 "use client";
 
-import dynamic from "next/dynamic";
+import CalendarHeatmap from "react-calendar-heatmap";
 import Link from "next/link";
+import type { SVGAttributes } from "react";
 import { useEffect, useMemo, useState } from "react";
-import { useTheme } from "next-themes";
-import { motion } from "framer-motion";
 import { Tooltip } from "react-tooltip";
 
 import { githubConfig } from "@/config/Github";
@@ -13,21 +12,32 @@ import { Button } from "@/components/ui/button";
 
 import "react-calendar-heatmap/dist/styles.css";
 import Container from "../common/Container";
-// import "@/styles/github-calendar.css"; // We will inject styles via globals or module
-
-// Dynamically import CalendarHeatmap to avoid SSR issues
-const CalendarHeatmap = dynamic(() => import("react-calendar-heatmap"), {
-    ssr: false,
-});
 
 type ContributionItem = {
     date: string;
     count: number;
 };
 
-export default function Github() {
-    const { theme } = useTheme();
+type CalendarValue = { date: string; count?: number } | undefined;
+type TooltipAttrs = Omit<
+    SVGAttributes<SVGSVGElement>,
+    "key" | "width" | "height" | "x" | "y" | "className" | "onClick" | "onMouseOver" | "onMouseLeave"
+>;
 
+const activityYear = new Date().getFullYear();
+const startDate = new Date(`${activityYear}-01-01`);
+const endDate = new Date(`${activityYear}-12-31`);
+
+function getTooltipAttrs(value: CalendarValue): TooltipAttrs {
+    if (!value?.date) return { role: "img" };
+
+    return {
+        "data-tooltip-id": "github-tooltip",
+        "data-tooltip-content": `${value.count ?? 0} contributions on ${value.date}`,
+    } as unknown as TooltipAttrs;
+}
+
+export default function Github() {
     const [data, setData] = useState<ContributionItem[] | null>(null);
     const [error, setError] = useState(false);
 
@@ -37,34 +47,21 @@ export default function Github() {
 
         const fetchData = async () => {
             try {
-                // Using a proxy or direct API? Assuming the config URL returns the structure
-                const res = await fetch(
-                    // Assuming this API returns the structure { contributions: [ [ { date, contributionCount } ] ] }
-                    // If using github-contributions-api.deno.dev, it might need slight adjustment
-                    `${githubConfig.apiUrl}/${githubConfig.username}.json?from=2025-01-01&to=2025-12-31`,
-                    { signal: controller.signal, cache: "force-cache" }
-                );
+                const params = new URLSearchParams({
+                    username: githubConfig.username,
+                    from: `${activityYear}-01-01`,
+                    to: `${activityYear}-12-31`,
+                });
+                const res = await fetch(`/api/github-contributions?${params}`, {
+                    signal: controller.signal,
+                });
 
                 if (!res.ok) throw new Error("Failed to fetch GitHub data");
 
                 const json = await res.json();
-
-                // Flatten the contribution calendar (it's usually nested by weeks)
-                // Adjust based on actual API response structure. 
-                // Example structure from some APIs: { total: number, contributions: [[Day, Day...], [Day...]] }
-
-                // Let's assume the API returns a flat list or we flatten it.
-                // If using https://github-contributions-api.deno.dev/{username}.json:
-                // Response: { totalContributions: 1234, contributions: [ [ { date: "2024-01-01", contributionCount: 5, ... } ] ] }
-
-                const flattened = json.contributions.flat().map((day: any) => ({
-                    date: day.date,
-                    count: day.contributionCount,
-                }));
-
-                setData(flattened);
+                setData(json.contributions);
             } catch (e) {
-                if ((e as Error).name !== 'AbortError') {
+                if ((e as Error).name !== "AbortError") {
                     console.error(e);
                     setError(true);
                 }
@@ -76,18 +73,13 @@ export default function Github() {
         return () => controller.abort();
     }, []);
 
-    // Calculate total for 2025
-    const total2025 = useMemo(() => {
+    const total = useMemo(() => {
         if (!data) return 0;
         return data.reduce((acc, curr) => {
             const year = new Date(curr.date).getFullYear();
-            return year === 2025 ? acc + curr.count : acc;
+            return year === activityYear ? acc + curr.count : acc;
         }, 0);
     }, [data]);
-
-    // Define range for 2025
-    const startDate = new Date("2024-12-31"); // Start just before to show full year correctly
-    const endDate = new Date("2025-12-31");
 
     const loading = !data && !error;
 
@@ -119,25 +111,18 @@ export default function Github() {
                 <div className="rounded-xl border-none p-6">
                     <div className="github-calendar-wrapper w-full overflow-x-auto pb-2">
                         <div className="min-w-[600px]">
-                            {/* @ts-ignore - dynamic import type issue handling */}
                             <CalendarHeatmap
                                 startDate={startDate}
                                 endDate={endDate}
                                 values={data}
-                                classForValue={(value: ContributionItem) => {
+                                classForValue={(value) => {
                                     if (!value || value.count === 0) return 'color-empty';
                                     if (value.count < 3) return 'color-scale-1';
                                     if (value.count < 6) return 'color-scale-2';
                                     if (value.count < 10) return 'color-scale-3';
                                     return 'color-scale-4';
                                 }}
-                                tooltipDataAttrs={(value: ContributionItem) => {
-                                    if (!value || !value.date) return null;
-                                    return {
-                                        'data-tooltip-id': 'github-tooltip',
-                                        'data-tooltip-content': `${value.count} contributions on ${value.date}`,
-                                    };
-                                }}
+                                tooltipDataAttrs={getTooltipAttrs}
                                 showWeekdayLabels={true}
                                 gutterSize={3}
                             />
@@ -148,7 +133,7 @@ export default function Github() {
                     {/* Footer */}
                     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-0 pt-4 border-t border-border/50 mt-4">
                         <div className="text-sm text-foreground/80 font-medium">
-                            {total2025.toLocaleString()} activities in 2025
+                            {total.toLocaleString()} activities in {activityYear}
                         </div>
 
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">

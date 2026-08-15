@@ -319,6 +319,21 @@ export const projects: Projects[] = [
             { name: "MongoDB", icon: <MongoDB /> },
         ]
     },
+    {
+        name: "Rewise",
+        description: "A premium cyber-themed productivity suite with spaced repetition, task management, offline focus tracking, and analytics for building better memory and habits.",
+        image: '/Projects/rewise.png',
+        isCompleted: true,
+        category: "fun-projects",
+        gitHub: 'https://github.com/NishulDhakar/Rewise',
+        liveLink: 'https://rewise.nishul.dev/',
+        technologies: [
+            { name: "Next.js", icon: <NextJs /> },
+            { name: "TypeScript", icon: <TypeScript /> },
+            { name: "Tailwind CSS", icon: <TailwindCss /> },
+            { name: "Framer Motion", icon: <Motion /> },
+        ]
+    },
 
     //     {
     //     name: "Job Hunting",
