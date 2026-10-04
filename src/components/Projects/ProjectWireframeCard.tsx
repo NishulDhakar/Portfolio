@@ -27,6 +27,15 @@ export function ProjectWireframeCard({ project }: ProjectWireframeCardProps) {
             [ In Progress ]
           </div>
         )}
+
+        {project.badge && (
+          <div className="absolute top-0 right-0 w-32 h-32 overflow-hidden pointer-events-none z-10">
+            <div className="absolute top-5 -right-10 w-40 rotate-45 bg-yellow-400 text-black text-[10px] font-bold font-wireframe py-0.5 text-center shadow border-y border-dashed border-black/40 flex items-center justify-center gap-1">
+              <span className="size-1.5 rounded-full bg-teal-600 animate-pulse" />
+              <span>{project.badge}</span>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Content */}

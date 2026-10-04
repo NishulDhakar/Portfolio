@@ -29,6 +29,15 @@ export function ProjectCard({ project }: ProjectCardProps) {
             In Progress
           </div>
         )}
+
+        {project.badge && (
+          <div className="absolute -top-2 -right-2 w-32 h-32 overflow-hidden rounded-tr-xl z-20 pointer-events-none">
+            <div className="absolute bg-[#FACC15] text-black text-[11px] font-bold py-1 px-10 right-[-45px] top-[40px] w-[200px] transform rotate-45 text-center flex items-center justify-center gap-1.5 shadow-md border-y border-dashed border-black/40 tracking-wider">
+              <span className="size-1.5 rounded-full bg-teal-600 animate-pulse shrink-0" />
+              <span>{project.badge}</span>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Content */}

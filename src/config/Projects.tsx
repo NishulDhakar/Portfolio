@@ -37,6 +37,7 @@ export interface Projects {
     technologies: Technology[];
     isCompleted: boolean;
     category: ProjectCategory;
+    badge?: string;
 }
 
 export const projects: Projects[] = [
@@ -56,21 +57,21 @@ export const projects: Projects[] = [
         { name: "PostgreSQL", icon: <PostgreSQL /> },
     ]
 },
-{
-    name: "Shell",
-    description: "A lightweight Python shell engine built for learning command parsing, process execution, and shell behavior through a simple and extensible terminal environment.",
-    image: "/Projects/shell.png",
-    isCompleted: false,
-    category: "product",
-    gitHub: "https://github.com/NishulDhakar/Shell",
-    liveLink: "",
-    technologies: [
-        { name: "Python", icon: <Python /> },
-        { name: "CLI", icon: <Terminal /> },
-        { name: "OOP", icon: <Code /> },
-        { name: "Git", icon: <Git /> },
-    ]
-},
+// {
+//     name: "Shell",
+//     description: "A lightweight Python shell engine built for learning command parsing, process execution, and shell behavior through a simple and extensible terminal environment.",
+//     image: "/Projects/shell.png",
+//     isCompleted: false,
+//     category: "product",
+//     gitHub: "https://github.com/NishulDhakar/Shell",
+//     liveLink: "",
+//     technologies: [
+//         { name: "Python", icon: <Python /> },
+//         { name: "CLI", icon: <Terminal /> },
+//         { name: "OOP", icon: <Code /> },
+//         { name: "Git", icon: <Git /> },
+//     ]
+// },
     {
         name: "Blync Web",
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
@@ -79,6 +80,7 @@ export const projects: Projects[] = [
         category: "product",
         gitHub: 'https://github.com/NishulDhakar/blyncWeb',
         liveLink: 'https://games.nishul.dev/',
+        badge: "6k+ active users",
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
             { name: "TypeScript", icon: <TypeScript /> },
