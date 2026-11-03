@@ -80,7 +80,7 @@ export const projects: Projects[] = [
         category: "product",
         gitHub: 'https://github.com/NishulDhakar/blyncWeb',
         liveLink: 'https://games.nishul.dev/',
-        badge: "6k+ active users",
+        badge: "10k+ active users",
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
             { name: "TypeScript", icon: <TypeScript /> },
