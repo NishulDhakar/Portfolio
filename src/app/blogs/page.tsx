@@ -9,7 +9,7 @@ import { Blogs, blogs } from "@/config/Blog";
 
 export default function BlogsPage() {
     return (
-        <Container className="py-16 px-2 bg-background">
+        <Container className="py-16 px-2">
             <div className="space-y-8">
                 {/* Header */}
                 <div className="space-y-4 text-center">
