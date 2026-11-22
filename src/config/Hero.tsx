@@ -40,9 +40,9 @@ export const HeroConfig = {
         },
           {
             icon: <TelegramIcon />,
-            url: 'https://t.me/nishuldhakar',
+            url: 'https://t.me/savvyop',
             name: 'Telegram',
-            usernameDisplay: '@nishuldhakar',
+            usernameDisplay: '@savvyop',
         },
 
         // {

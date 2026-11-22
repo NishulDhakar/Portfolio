@@ -1,3 +1,7 @@
+import { generateMetadata as getMetadata } from "@/config/Meta";
+
+export const metadata = getMetadata("/blogs");
+
 import Container from "@/components/common/Container";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { Separator } from "@/components/ui/separator";
@@ -32,7 +36,7 @@ export default function BlogsPage() {
                             )}
                         </h2>
                     </div>
-                    <div className="flex flex-col sm:flex-row gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         {blogs.map((blog: Blogs) => (
                             <BlogCard key={blog.slug} post={blog} />
                         ))}

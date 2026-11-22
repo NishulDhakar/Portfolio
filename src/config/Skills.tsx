@@ -2,11 +2,7 @@ import { ReactNode } from "react";
 
 import AWS from "@/components/technologies/AWS";
 import Docker from "@/components/technologies/Docker";
-import BootStrap from "@/components/technologies/BootStrap";
 import Bun from "@/components/technologies/Bun";
-import NPM from "@/components/technologies/NPM";
-import Html from "@/components/technologies/Html";
-import CSS from "@/components/technologies/CSS";
 import ExpressJs from "@/components/technologies/ExpressJs";
 import JavaScript from "@/components/technologies/JavaScript";
 import Cpp from "@/components/technologies/Cpp";
@@ -14,7 +10,6 @@ import Python from "@/components/technologies/Python";
 import MongoDB from "@/components/technologies/MongoDB";
 import Motion from "@/components/technologies/Motion";
 import NextJs from "@/components/technologies/NextJs";
-import Netlify from "@/components/technologies/Netlify";
 import NodeJs from "@/components/technologies/NodeJs";
 import PostgreSQL from "@/components/technologies/PostgreSQL";
 import Prisma from "@/components/technologies/Prisma";
@@ -38,7 +33,6 @@ import ScikitLearn from "@/components/technologies/ScikitLearn";
 import Git from "@/components/technologies/Git";
 import Azure from "@/components/technologies/Azure";
 import Inngest from "@/components/technologies/Inngest";
-import Yfinance from "@/components/technologies/Yfinance";
 import LangGraph from "@/components/technologies/LangGraph";
 import WebSockets from "@/components/technologies/WebSockets";
 import Zustand from "@/components/technologies/Zustand";
@@ -49,14 +43,6 @@ export type SkillItem = {
 };
 
 export const skillsConfig: SkillItem[] = [
-    {
-        name: "HTML",
-        icon: <Html />
-    },
-    {
-        name: "CSS",
-        icon: <CSS />
-    },
     {
         name: "JavaScript",
         icon: <JavaScript />
@@ -96,10 +82,6 @@ export const skillsConfig: SkillItem[] = [
     {
         name: "Tailwind CSS",
         icon: <TailwindCss />
-    },
-    {
-        name: "Bootstrap",
-        icon: <BootStrap />
     },
     {
         name: "AWS",
@@ -150,10 +132,6 @@ export const skillsConfig: SkillItem[] = [
         icon: <Pandas />
     },
     {
-        name: "yfinance",
-        icon: <Yfinance />
-    },
-    {
         name: "Prisma",
         icon: <Prisma />
     },
@@ -166,16 +144,8 @@ export const skillsConfig: SkillItem[] = [
     //     icon: <Vercel />
     // },
     {
-        name: "Netlify",
-        icon: <Netlify />
-    },
-    {
         name: "Bun",
         icon: <Bun />
-    },
-    {
-        name: "npm",
-        icon: <NPM />
     },
     {
         name: "LangChain",

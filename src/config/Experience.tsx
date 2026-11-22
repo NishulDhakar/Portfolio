@@ -10,6 +10,7 @@ import PyTorch from "@/components/technologies/PyTorch";
 import OpenAi from "@/components/technologies/OpenAi";
 import LangChain from "@/components/technologies/LangChain";
 import FastAPI from "@/components/technologies/FastAPI";
+import Laravel from "@/components/technologies/Laravel";
 
 export interface Technology {
     name: string;
@@ -41,12 +42,12 @@ export const experiences: Experience[] = [
         company: 'TheHouseKraft',
         position: 'Machine Learning Engineer',
         location: 'Bengaluru, Karnataka, India',
-        image: '/image.png',
+        image: '/hk.png',
         description: [
-            "Built and deployed AI/ML solutions.",
-            "Developed LLM, RAG & automation workflows.",
-            "Integrated AI APIs and production systems.",
-            "Optimized models and backend performance.",
+            "Building a multi-agent AI system that coordinates specialised agents to plan and carry out user tasks.",
+            "Implementing the *AG-UI protocol* so agents can stream events and change the app's UI live, not just reply with text.",
+            "Developing LLM, RAG and tool-calling workflows in Python and FastAPI, and integrating them into production.",
+            "Working across the stack when needed: backend APIs and React/Next.js frontend for agent-driven features.",
         ],
         startDate: 'Aug 2026',
         endDate: 'Present',
@@ -80,6 +81,16 @@ export const experiences: Experience[] = [
         name: 'FastAPI',
         href: 'https://fastapi.tiangolo.com/',
         icon: <FastAPI />,
+    },
+    {
+        name: 'React',
+        href: 'https://react.dev/',
+        icon: <ReactIcon />,
+    },
+    {
+        name: 'Next.js',
+        href: 'https://nextjs.org/',
+        icon: <NextJs />,
     },
     // {
     //     name: 'RAG',
@@ -167,10 +178,9 @@ export const experiences: Experience[] = [
         location: 'Bhopal, Madhya Pradesh, India',
         image: '/assets/averoft.jpeg',
         description: [
-            "Contributing to full-stack development using Next.js, React, Node.js, Express.js, and MongoDB.",
-            "Collaborated in a 5-member team to work on Skaio, a student social platform.",
-            "Developed SchoolOS, a school management system.",
-            "Built production features using React, Next.js, and Laravel.",
+            "Built full-stack production features with *React* on the frontend and *Laravel* on the backend.",
+            "Developed SchoolOS, a school management system covering students, attendance, schedules and user roles.",
+            "Worked in a 5-member team on Skaio, a student social platform, using Next.js, Node.js and MongoDB.",
         ],
         startDate: 'Aug 2025',
         endDate: 'Dec 2025',
@@ -184,6 +194,11 @@ export const experiences: Experience[] = [
                 name: 'React',
                 href: 'https://react.dev/',
                 icon: <ReactIcon />,
+            },
+            {
+                name: 'Laravel',
+                href: 'https://laravel.com/',
+                icon: <Laravel />,
             },
             {
                 name: 'Node.js',

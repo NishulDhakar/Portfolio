@@ -4,13 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "i.scdn.co",
-        pathname: "/**",
-      },
-    ],
+    remotePatterns: [{ protocol: "https", hostname: "opengraph.githubassets.com" }],
   },
 };
 

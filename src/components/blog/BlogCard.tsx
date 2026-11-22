@@ -22,7 +22,7 @@ export function BlogCard({ post }: BlogCardProps) {
     });
 
     return (
-        <Card className="group h-full w-full overflow-hidden border-gray-100 p-0 shadow-none transition-all dark:border-gray-800">
+        <Card className="group flex h-full w-full flex-col overflow-hidden border-gray-100 p-0 shadow-none transition-all dark:border-gray-800">
             <CardHeader className="p-0">
                 <div className="relative aspect-video overflow-hidden">
                     <Link href={`${slug}`} target="_blank">
@@ -40,7 +40,7 @@ export function BlogCard({ post }: BlogCardProps) {
                     <p className="text-secondary mt-4 line-clamp-3">{description}</p>
                 </div>
             </CardContent>
-            <CardFooter className="p-6 pt-0">
+            <CardFooter className="mt-auto p-6 pt-0">
                 <div className="flex w-full flex-col space-y-3">
                     <div className="mt-4 flex items-center justify-between gap-2">
                         <time

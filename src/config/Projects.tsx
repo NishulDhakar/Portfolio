@@ -43,36 +43,6 @@ export interface Projects {
 export const projects: Projects[] = [
 
 {
-    name: "Drova Studio",
-    description: "Create marketing videos 10× faster with AI avatars, AI UGC creators, voice cloning, and automated content generation designed for creators, startups, and brands.",
-    image: "/Projects/drova.jpg",
-    isCompleted: false,
-    category: "AI Products",
-    gitHub: "https://github.com/NishulDhakar/Drova-Studio",
-    liveLink: "https://drova.studio",
-    technologies: [
-        { name: "Next.js", icon: <NextJs /> },
-        { name: "TypeScript", icon: <TypeScript /> },
-        { name: "Tailwind CSS", icon: <TailwindCss /> },
-        { name: "PostgreSQL", icon: <PostgreSQL /> },
-    ]
-},
-// {
-//     name: "Shell",
-//     description: "A lightweight Python shell engine built for learning command parsing, process execution, and shell behavior through a simple and extensible terminal environment.",
-//     image: "/Projects/shell.png",
-//     isCompleted: false,
-//     category: "product",
-//     gitHub: "https://github.com/NishulDhakar/Shell",
-//     liveLink: "",
-//     technologies: [
-//         { name: "Python", icon: <Python /> },
-//         { name: "CLI", icon: <Terminal /> },
-//         { name: "OOP", icon: <Code /> },
-//         { name: "Git", icon: <Git /> },
-//     ]
-// },
-    {
         name: "Blync Web",
         description: "A brain games platform, designed to help students prepare for placement game rounds. Built with Next.js, TypeScript, and Tailwind CSS.",
         image: '/Projects/games.png',
@@ -89,7 +59,7 @@ export const projects: Projects[] = [
             { name: "PostgreSQL", icon: <PostgreSQL /> },
         ]
     },
-            {
+    {
         name: "Simple Invest",
         description: "A simple investment tracker with real-time insights and automated email updates for market and watchlist stocks.",
         image: '/Projects/trade.png',
@@ -105,12 +75,27 @@ export const projects: Projects[] = [
         ]
     },
     {
+    name: "Drova Studio",
+    description: "Create marketing videos 10× faster with AI avatars, AI UGC creators, voice cloning, and automated content generation designed for creators, startups, and brands.",
+    image: "/Projects/drova.jpg",
+    isCompleted: false,
+    category: "AI Products",
+    gitHub: "https://github.com/NishulDhakar/Drova-Studio",
+    liveLink: "https://drova.studio",
+    technologies: [
+        { name: "Next.js", icon: <NextJs /> },
+        { name: "TypeScript", icon: <TypeScript /> },
+        { name: "Tailwind CSS", icon: <TailwindCss /> },
+        { name: "PostgreSQL", icon: <PostgreSQL /> },
+    ]
+},
+    {
         name: "Vizzy",
         description: "An AI creative assistant that chats, generates images, and remembers you — built with a FastAPI backend, LangGraph agents, and a Next.js frontend.",
         image: '/Projects/pr1.png',
         isCompleted: true,
         category: "AI Products",
-        gitHub: 'https://github.com/NishulDhakar/Vizzy-v1',
+        gitHub: 'https://github.com/NishulDhakar/Vizzy',
         liveLink: 'https://vizzy.nishul.dev',
         technologies: [
             { name: "Python", icon: <Python /> },
@@ -121,6 +106,31 @@ export const projects: Projects[] = [
             { name: "Tailwind CSS", icon: <TailwindCss /> },
         ]
     },
+//     {
+//         name: "Laya Hub",
+//         description: "Self-hosted inference gateway for the Laya decision model: API keys, per-key rate limits, p95 latency and usage analytics, and an admin dashboard. FastAPI + Next.js on a CPU-only VPS.",
+//         image: "https://opengraph.githubassets.com/1/NishulDhakar/laya-wrapper",
+//         isCompleted: true,
+//         category: "AI Products",
+//         gitHub: "https://github.com/NishulDhakar/laya-wrapper",
+//         technologies: [
+//         ]
+//     },
+// {
+//     name: "Shell",
+//     description: "A lightweight Python shell engine built for learning command parsing, process execution, and shell behavior through a simple and extensible terminal environment.",
+//     image: "/Projects/shell.png",
+//     isCompleted: false,
+//     category: "product",
+//     gitHub: "https://github.com/NishulDhakar/Shell",
+//     liveLink: "",
+//     technologies: [
+//         { name: "Python", icon: <Python /> },
+//         { name: "CLI", icon: <Terminal /> },
+//         { name: "OOP", icon: <Code /> },
+//         { name: "Git", icon: <Git /> },
+//     ]
+// },
 
     {
     name: "Bots gallery",
@@ -158,7 +168,7 @@ export const projects: Projects[] = [
         image: '/Projects/ps.png',
         isCompleted: true,
         category: "design",
-        gitHub: 'https://github.com/NishulDhakar/propsoch',
+        gitHub: 'https://github.com/NishulDhakar/propsoch_landingpage',
         liveLink: 'https://propsoch.nishul.dev/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
@@ -211,7 +221,6 @@ export const projects: Projects[] = [
         image: '/Projects/pr4.png',
         isCompleted: true,
         category: "design",
-        gitHub: 'https://github.com/NishulDhakar/Brahmand',
         liveLink: 'https://brahmand-opal.vercel.app/',
         technologies: [
             { name: "React", icon: <ReactIcon /> },
@@ -283,7 +292,6 @@ export const projects: Projects[] = [
         image: '/Projects/shi.png',
         isCompleted: true,
         category: "product",
-        gitHub: 'https://github.com/NishulDhakar/ShipAuth',
         liveLink: 'https://shipauth.vercel.app/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
@@ -388,7 +396,6 @@ export const projects: Projects[] = [
         image: '/Projects/hotel.png',
         isCompleted: true,
         category: "design",
-        gitHub: 'https://github.com/NishulDhakar/hotel-ui',
         liveLink: 'https://hotel-web-mocha.vercel.app/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
@@ -444,7 +451,6 @@ export const projects: Projects[] = [
         image: '/Projects/arc.png',
         isCompleted: true,
         category: "design",
-        gitHub: 'https://github.com/NishulDhakar/ARC-logistics',
         liveLink: 'https://arc-logistics.vercel.app/',
         technologies: [
             { name: "Next.js", icon: <NextJs /> },
@@ -543,7 +549,6 @@ export const projects: Projects[] = [
         image: '/Projects/d.png',
         isCompleted: true,
         category: "fun-projects",
-        gitHub: 'https://github.com/NishulDhakar/dropithere',
         liveLink: 'https://dropithere.nishul.dev/',
         technologies: [
             { name: "React", icon: <ReactIcon /> },

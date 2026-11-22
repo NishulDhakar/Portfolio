@@ -20,7 +20,7 @@ export default function Home() {
       <Experience />
       <Projects />
       <Github />
-      {/* <Skills /> */}
+      <Skills />
       {/* <Blog /> */}
       <Contact />
       {/* <Quote /> */}

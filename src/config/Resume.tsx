@@ -1,4 +1,4 @@
 export const resumeConfig = {
-    url: "https://drive.google.com/file/d/16qfGbV90ifw1QSE_w1SH6LXnYnusKbBl/preview"
+    url: "https://drive.google.com/file/d/1Z1U7Zw2tWaDjdSGjV_R48RrpuKQ0wrL3/preview"
 }
 

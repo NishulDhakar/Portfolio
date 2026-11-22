@@ -6,9 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "spotify-token": "node scripts/get-spotify-refresh-token.mjs",
-    "spotify-exchange": "node scripts/exchange-spotify-code.mjs"
+    "lint": "eslint"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.12",
