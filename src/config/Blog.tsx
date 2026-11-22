@@ -19,12 +19,12 @@ export interface Blogs {
 
 export const blogs: Blogs[] = [
     {
-        slug: "https://medium.com/@nishuldhakar/game-based-aptitude-overview-8a160ad8a3f7",
+        slug: "https://medium.com/@nishuldhakar/a-simple-4-step-plan-for-solving-any-problem-7bcf53413d4f",
         frontmatter: {
-            title: "Game-Based Aptitude Overview",
-            description: "A comprehensive guide to understanding game-based cognitive assessments used by companies like Capgemini and Cognizant.",
-            image: "/blog/games.png",
-            date: "2026-07-08",
+            title: "A Simple 4-Step Plan for Solving Any Problem",
+            description: "What to do when you have no idea what to do: understand, plan, do, look back, and why a few minutes of planning saves hours of debugging.",
+            image: "/blog/step4.png",
+            date: "2026-11-21",
             isPublished: true
         }
     },

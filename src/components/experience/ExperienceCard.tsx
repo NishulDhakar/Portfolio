@@ -25,7 +25,7 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
             type="single"
             collapsible
             className="flex flex-col border rounded-xl p-3 pt-0 pb-0 cursor-pointer bg-white/50 dark:bg-white/3 hover:border-black/16 dark:hover:border-white/16 transition-all duration-10 ease-in-out"
-            defaultValue="Alter Dimensions Innovations"
+            defaultValue={experience.isCurrent ? experience.company : undefined}
         >
             <div className="flex flex-col gap-4">
                 <AccordionItem value={experience.company}>

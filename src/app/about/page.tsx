@@ -1,3 +1,7 @@
+import { generateMetadata as getMetadata } from "@/config/Meta";
+
+export const metadata = getMetadata("/about");
+
 export default function About() {
   return (
     <main className="min-h-screen bg-white dark:bg-black">

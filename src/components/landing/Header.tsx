@@ -12,7 +12,7 @@ export default function Header() {
                 <div className="relative overflow-hidden rounded-2xl min-h-32 sm:h-40 ">
                     <Image
                         src={banner}
-                        alt="banner"
+                        alt="Nishul Dhakar banner"
                         width={1000}
                         height={1000}
                         className="h-full w-full object-cover"
@@ -23,7 +23,7 @@ export default function Header() {
                     <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden border-4 shadow-xl border-white bg-white dark:border-black">
                         <Image
                             src={avatar}
-                            alt="avatar"
+                            alt="Nishul Dhakar"
                             width={1000}
                             height={1000}
                             className="h-full w-full object-cover"

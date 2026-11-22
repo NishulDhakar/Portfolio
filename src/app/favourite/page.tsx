@@ -1,3 +1,7 @@
+import { generateMetadata as getMetadata } from "@/config/Meta";
+
+export const metadata = getMetadata("/favourite");
+
 import Container from "@/components/common/Container";
 import { Separator } from "@/components/ui/separator";
 

@@ -15,10 +15,10 @@ export default function Hero() {
             <div className="mb-4 flex items-center justify-between">
                 <div className="">
                     <div className="flex items-center gap-1 flex-wrap">
-                        <h1 className="font-space-grotesk text-xl sm:text-2xl font-semibold text-foreground">Nishul dhakar</h1>
+                        <h1 className="font-space-grotesk text-xl sm:text-2xl font-semibold text-foreground">Nishul Dhakar</h1>
                         <Image
                         src="/checkverify.svg"
-                        alt="badge"
+                        alt="Verified"
                         width={24}
                         height={24}
                         className="h-5 w-5"
@@ -38,7 +38,7 @@ export default function Hero() {
             </div>
 
             <p className="text-sm sm:text-base text-foreground/70 leading-relaxed mb-5 sm:mb-6">
-                Hey, I’m Nishul Dhakar. I build end-to-end products from idea to production. Working across frontend, backend, and AI systems, I own the full lifecycle design build deploy iterate focused on shippingreal results.
+                Hey, I’m Nishul Dhakar. I build end-to-end products from idea to production. Working across frontend, backend, and AI systems, I own the full lifecycle (design, build, deploy, iterate), focused on shipping real results.
             </p> {/* <p>
                 Tech stacks don’t scare me. I learn whatever the project needs. I like modern tools, AI, and figuring things out fast basically a professional problem solver with a keyboard.
             </p> */}

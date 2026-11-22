@@ -2,6 +2,7 @@ import React from "react";
 
 import { Button } from "../ui/button";
 import Link from "next/link";
+// import Finder from "../explore/Finder";
 import Container from "@/components/common/Container";
 import { type Projects, projects } from "@/config/Projects";
 import { ProjectCard } from "../Projects/ProjectCard";
@@ -16,8 +17,9 @@ export default function Projects() {
                 ))}
             </div>
             <div className="mt-8 flex justify-center">
+                {/* <Finder /> */}
                 <Button variant="outline">
-                    <Link href="/projects">Show all projects</Link>
+                    <Link href="/projects">Explore more</Link>
                 </Button>
             </div>
         </Container>
