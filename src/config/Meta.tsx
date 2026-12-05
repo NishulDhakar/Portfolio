@@ -52,6 +52,7 @@ export const pageMetaData: Record<string, PageMeta> = {
     '/work-experience': page('Work Experience', 'Work experience of Nishul Dhakar across machine learning and full-stack engineering roles.'),
     '/about': page('About', 'About Nishul Dhakar: engineer, developer and builder from India.'),
     '/books': page('Books', 'Books Nishul Dhakar is reading and recommends.'),
+    '/movies': page('Movies', 'Movies on Nishul Dhakar\'s watchlist, watched and to watch.'),
     '/favourite': page('Favourites', 'Tools, apps and things Nishul Dhakar uses and likes.'),
     '/prompts': page('Prompts', 'A collection of useful AI prompts curated by Nishul Dhakar.'),
 }

@@ -8,7 +8,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useLenis } from "lenis/react";
 import {
     ArrowUpRight, Briefcase, ChevronLeft, FileText, Folder, FolderOpen,
-    LayoutGrid, List, PenLine, Star, X, BookOpen, Heart,
+    LayoutGrid, List, PenLine, Star, X, BookOpen, Heart, Clapperboard,
 } from "lucide-react";
 
 import { projects, type Projects, type ProjectCategory } from "@/config/Projects";
@@ -293,6 +293,7 @@ export default function Finder() {
                                     ))}
                                     <p className="hidden px-2 pb-1 pt-4 text-[11px] font-medium text-muted-foreground sm:block">Pages</p>
                                     <SideLink href="/books"><BookOpen className="size-4" />Books</SideLink>
+                                    <SideLink href="/movies"><Clapperboard className="size-4" />Movies</SideLink>
                                     <SideLink href="/favourite"><Heart className="size-4" />Favourites</SideLink>
                                     <p className="hidden px-2 pb-1 pt-4 text-[11px] font-medium text-muted-foreground sm:block">Tags</p>
                                     {TAGS.map(({ tag, color }) => (
