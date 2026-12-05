@@ -2,6 +2,7 @@
 
 import { Link } from "next-view-transitions";
 import { AnimatePresence, motion } from "motion/react";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 import { ThemeToggleButton } from "@/components/common/ThemeSwitch";
@@ -12,12 +13,15 @@ const navLinks = [
   { href: "/projects", label: "Projects" },
   { href: "/blogs", label: "Blogs" },
   // { href: "/prompts", label: "Prompts" },
-  // { href: "/books", label: "Books" },
-  // { href: "/favourite", label: "Favourite" },
+  { href: "/books", label: "Books" },
+  { href: "/movies", label: "Movies" },
+  { href: "/favourite", label: "Favourites" },
 ];
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = usePathname();
+  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
   const closeMenu = () => setMenuOpen(false);
 
@@ -43,9 +47,11 @@ export default function Navbar() {
                 <Link
                   key={href}
                   href={href}
+                  aria-current={isActive(href) ? "page" : undefined}
                   className={cn(
                     "text-sm font-medium text-foreground/80 transition-colors hover:text-foreground",
-                    "underline-offset-4 hover:underline"
+                    "underline-offset-4 hover:underline",
+                    isActive(href) && "text-foreground underline"
                   )}
                 >
                   {label}
@@ -130,9 +136,11 @@ export default function Navbar() {
                     <Link
                       href={href}
                       onClick={closeMenu}
+                      aria-current={isActive(href) ? "page" : undefined}
                       className={cn(
                         "block rounded-lg px-4 py-3 text-base font-medium text-foreground/90",
-                        "hover:bg-accent hover:text-accent-foreground transition-colors"
+                        "hover:bg-accent hover:text-accent-foreground transition-colors",
+                        isActive(href) && "bg-accent text-accent-foreground"
                       )}
                     >
                       {label}
