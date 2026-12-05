@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { projects } from "@/config/Projects";
 import { ProjectCard } from "@/components/Projects/ProjectCard";
 import { ProjectWireframeCard } from "@/components/Projects/ProjectWireframeCard";
@@ -25,47 +25,7 @@ const sections = [
 ];
 
 export default function ProjectsPage() {
-    const [isWireframe, setIsWireframe] = useState(false);
-    const [activeSection, setActiveSection] = useState("working-on");
-
-    // Track active section on scroll to highlight in sidebar
-    useEffect(() => {
-        const handleScroll = () => {
-            const scrollPosition = window.scrollY + 180;
-            for (const section of sections) {
-                const el = document.getElementById(section.id);
-                if (el) {
-                    const top = el.offsetTop;
-                    const height = el.offsetHeight;
-                    if (scrollPosition >= top && scrollPosition < top + height) {
-                        setActiveSection(section.id);
-                        break;
-                    }
-                }
-            }
-        };
-
-        window.addEventListener("scroll", handleScroll);
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
-
-    const scrollToSection = (id: string) => {
-        const el = document.getElementById(id);
-        if (el) {
-            const offset = 100; // offset for sticky header/navbar
-            const bodyRect = document.body.getBoundingClientRect().top;
-            const elementRect = el.getBoundingClientRect().top;
-            const elementPosition = elementRect - bodyRect;
-            const offsetPosition = elementPosition - offset;
-
-            window.scrollTo({
-                top: offsetPosition,
-                behavior: "smooth"
-            });
-            setActiveSection(id);
-        }
-    };
-
+    const [isWireframe] = useState(false);
     return (
         <div className={`relative w-full min-h-screen transition-all duration-500 ${
             isWireframe ? "bg-sketchy-grid text-foreground font-wireframe dark:[--color-border-grid:rgba(255,255,255,0.06)]" : "bg-transparent text-foreground"

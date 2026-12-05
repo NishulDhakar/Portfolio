@@ -3,13 +3,11 @@ import { HeroConfig } from "@/config/Hero";
 import { Link } from "next-view-transitions";
 import Container from "@/components/common/Container";
 import CV from "../svgs/CV";
-import SendIcon from "../svgs/SendIcon";
 import { Button } from "../ui/button";
 import Image from "next/image";
-import { ThemeToggleButton } from "../common/ThemeSwitch";
 
 export default function Hero() {
-    const { badge, socialsData } = HeroConfig;
+    const { socialsData } = HeroConfig;
     return (
         <Container className="relative z-10 rounded-2xl border p-6 sm:p-8 md-6 pt-14 sm:pt-12 bg-white/60 border-black/8 dark:bg-white/2 dark:border-white/8 opacity-100 transform-none mx-auto max-w-3xl">
             <div className="mb-4 flex items-center justify-between">
@@ -28,29 +26,16 @@ export default function Hero() {
                         <p className="sm:block text-muted-foreground text-sm">Engineer • Developer • Builder</p>
                     </div>
                 </div>
-                {/* <div>
-                    <ThemeToggleButton
-                        className="rounded-lg border border-border/50 bg-background/80 text-foreground hover:bg-accent hover:text-accent-foreground dark:bg-white/10 dark:hover:bg-white/20"
-                        blur={false}
-                    />
-
-                </div> */}
             </div>
 
             <p className="text-sm sm:text-base text-foreground/70 leading-relaxed mb-5 sm:mb-6">
                 Hey, I’m Nishul Dhakar. I build end-to-end products from idea to production. Working across frontend, backend, and AI systems, I own the full lifecycle (design, build, deploy, iterate), focused on shipping real results.
-            </p> {/* <p>
-                Tech stacks don’t scare me. I learn whatever the project needs. I like modern tools, AI, and figuring things out fast basically a professional problem solver with a keyboard.
-            </p> */}
+            </p>
             <div className="flex flex-wrap gap-2 sm:gap-3 mb-5 sm:mb-6">
 <Button variant={'default'} className="px-4 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium main-button hover:shadow-lg hover:scale-101 dark:text-white">
                     <CV />
                     <Link href={`/resume`}>Resume / CV</Link>
                 </Button>
-                {/* <Button variant={'outline'} className="px-4 transition-colors duration-10 sm:px-5 py-3 sm:py-2.5 text-xs sm:text-xs font-medium hover:shadow-lg hover:scale-101 dark:text-white">
-                    <SendIcon />
-                    <Link href={`/projects`}>All Projects</Link>
-                </Button> */}
             </div>
             <div className="mt-8 sm:mb-4">
                 <p className="text-xs sm:text-sm mb-2 sm:mb-3 text-foreground transition-colors duration-10">Me on <strong>Internet!</strong></p>
