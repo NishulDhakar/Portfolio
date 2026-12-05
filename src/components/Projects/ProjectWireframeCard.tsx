@@ -24,7 +24,7 @@ export function ProjectWireframeCard({ project }: ProjectWireframeCardProps) {
         {/* In Progress Flag */}
         {!project.isCompleted && (
           <div className="absolute top-2 left-2 border-sketchy-sm bg-amber-200 dark:bg-amber-950 text-foreground px-2 py-0.5 text-[11px] font-bold font-wireframe">
-            [ In Progress ]
+            [ Ongoing ]
           </div>
         )}
 

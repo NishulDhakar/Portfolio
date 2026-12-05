@@ -81,22 +81,23 @@ export const projects: Projects[] = [
             { name: "MongoDB", icon: <MongoDB /> },
         ]
     },
-    {
-        name: "Uni Notes",
-        description: "University notes and study platform with MDX-based content and a Notion-style interface for courses, subjects, syllabus, and PYQs.",
-        image: '/Projects/notes.png',
-        isCompleted: true,
-        category: "product",
-        badge: "10k+ students",
-        gitHub: 'https://github.com/NishulDhakar/Uni-notes',
-        liveLink: 'https://rgpvnotes.nishul.dev/',
-        technologies: [
-            { name: "Next.js", icon: <NextJs /> },
-            { name: "TypeScript", icon: <TypeScript /> },
-            { name: "Tailwind CSS", icon: <TailwindCss /> },
-            { name: "Framer Motion", icon: <Motion /> },
-        ]
-    },
+    // Uni Notes is hidden for now. Uncomment to show it again.
+    // {
+    //     name: "Uni Notes",
+    //     description: "University notes and study platform with MDX-based content and a Notion-style interface for courses, subjects, syllabus, and PYQs.",
+    //     image: '/Projects/notes.png',
+    //     isCompleted: true,
+    //     category: "product",
+    //     badge: "10k+ students",
+    //     gitHub: 'https://github.com/NishulDhakar/Uni-notes',
+    //     liveLink: 'https://rgpvnotes.nishul.dev/',
+    //     technologies: [
+    //         { name: "Next.js", icon: <NextJs /> },
+    //         { name: "TypeScript", icon: <TypeScript /> },
+    //         { name: "Tailwind CSS", icon: <TailwindCss /> },
+    //         { name: "Framer Motion", icon: <Motion /> },
+    //     ]
+    // },
     {
     name: "Drova Studio",
     description: "Create marketing videos 10× faster with AI avatars, AI UGC creators, voice cloning, and automated content generation designed for creators, startups, and brands.",

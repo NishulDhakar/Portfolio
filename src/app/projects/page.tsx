@@ -5,25 +5,6 @@ import { projects } from "@/config/Projects";
 import { ProjectCard } from "@/components/Projects/ProjectCard";
 import { ProjectWireframeCard } from "@/components/Projects/ProjectWireframeCard";
 
-// Grouping logic based on target categories
-const workingOn = projects.filter((p) => !p.isCompleted);
-const products = projects.filter(
-    (p) => p.isCompleted && (p.category === "product" || p.category === "AI Products")
-);
-const designs = projects.filter((p) => p.isCompleted && p.category === "design");
-const mobile = projects.filter((p) => p.isCompleted && p.category === "mobile");
-const telegram = projects.filter((p) => p.isCompleted && p.category === "telegram");
-const funProjects = projects.filter((p) => p.isCompleted && p.category === "fun-projects");
-
-const sections = [
-    { id: "working-on", label: "Working on", items: workingOn },
-    { id: "products", label: "Products", items: products },
-    { id: "designs", label: "Design & Landing Pages", items: designs },
-    { id: "telegram", label: "Telegram Bots", items: telegram },
-    { id: "fun-projects", label: "Fun Projects", items: funProjects },
-    { id: "mobile", label: "Mobile", items: mobile },
-];
-
 export default function ProjectsPage() {
     const [isWireframe] = useState(false);
     return (
@@ -69,42 +50,15 @@ export default function ProjectsPage() {
                         </button> */}
                     </div>
 
-                    {/* Layout with sticky sidebar outline and main grid */}
-                    <div className="flex flex-col lg:flex-row gap-8 items-start">
-                        {/* Main Grid Content */}
-                        <div className="flex-1 w-full space-y-12 sm:space-y-16">
-                            {sections.map((section) => (
-                                <section
-                                    key={section.id}
-                                    id={section.id}
-                                    className="scroll-mt-28 space-y-4 sm:space-y-6"
-                                >
-                                    <div className="flex items-center gap-4">
-                                        <h2 className={`text-xl sm:text-2xl font-bold tracking-tight text-foreground transition-all duration-300 ${
-                                            isWireframe ? "font-wireframe border-b border-dashed border-foreground/45 pb-1 lowercase" : ""
-                                        }`}>
-                                            {isWireframe ? `## ${section.label.toLowerCase()}` : section.label}
-                                            <span className={`ml-2 text-xs font-normal text-muted-foreground ${
-                                                isWireframe ? "font-wireframe text-foreground/75" : ""
-                                            }`}>
-                                                ({section.items.length} {section.items.length === 1 ? 'project' : 'projects'})
-                                            </span>
-                                        </h2>
-                                        <div className={`flex-1 border-t border-dashed border-foreground/10 ${isWireframe ? "border-foreground/30" : ""}`} />
-                                    </div>
-
-                                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                                        {section.items.map((project) => (
-                                            isWireframe ? (
-                                                <ProjectWireframeCard key={project.name} project={project} />
-                                            ) : (
-                                                <ProjectCard key={project.name} project={project} />
-                                            )
-                                        ))}
-                                    </div>
-                                </section>
-                            ))}
-                        </div>
+                    {/* All projects in one mixed list, in config order */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        {projects.map((project) => (
+                            isWireframe ? (
+                                <ProjectWireframeCard key={project.name} project={project} />
+                            ) : (
+                                <ProjectCard key={project.name} project={project} />
+                            )
+                        ))}
                     </div>
                 </div>
             </div>

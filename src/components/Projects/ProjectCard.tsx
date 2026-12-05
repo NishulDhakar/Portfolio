@@ -24,9 +24,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
         />
 
         {!project.isCompleted && (
-          <div className="absolute top-3 left-3 flex items-center gap-2 rounded-full bg-yellow-500/90 text-black text-xs font-medium px-3 py-1 shadow">
-            <span className="size-2 rounded-full bg-black animate-pulse" />
-            In Progress
+          <div className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full bg-yellow-500/90 text-black text-[11px] font-medium px-2.5 py-0.5 shadow">
+            <span className="size-1.5 rounded-full bg-black animate-pulse" />
+            Ongoing
           </div>
         )}
 
