@@ -4,7 +4,6 @@ import TypeScript from "@/components/technologies/TypeScript";
 import ReactIcon from "@/components/technologies/ReactIcon";
 import NodeJs from "@/components/technologies/NodeJs";
 import MongoDB from "@/components/technologies/MongoDB";
-import Figma from "@/components/technologies/Figma";
 import Python from "@/components/technologies/Python";
 import PyTorch from "@/components/technologies/PyTorch";
 import OpenAi from "@/components/technologies/OpenAi";

@@ -5,7 +5,6 @@ import Docker from "@/components/technologies/Docker";
 import Bun from "@/components/technologies/Bun";
 import ExpressJs from "@/components/technologies/ExpressJs";
 import JavaScript from "@/components/technologies/JavaScript";
-import Cpp from "@/components/technologies/Cpp";
 import Python from "@/components/technologies/Python";
 import MongoDB from "@/components/technologies/MongoDB";
 import Motion from "@/components/technologies/Motion";

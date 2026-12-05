@@ -4,10 +4,8 @@ import { Link } from "next-view-transitions";
 import Image from "next/image";
 
 import Skill from "../common/Skill";
-import { GithubIcon } from "../svgs/GitHub";
 import { LinkedinIcon } from "../svgs/Linkdedin";
 import { DribbbleIcon } from "../svgs/Dribble";
-import { TwitterIcon } from "../svgs/Twitter";
 import { Tooltip, TooltipContent, TooltipTrigger } from "../ui/tooltip";
 import { Accordion, AccordionItem, AccordionContent, AccordionTrigger } from "../ui/accordion";
 

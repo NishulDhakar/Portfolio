@@ -1,10 +1,7 @@
-import JavaScript from "@/components/technologies/JavaScript";
 import ReactIcon from "@/components/technologies/ReactIcon";
 import TailwindCss from "@/components/technologies/TailwindCss";
 import NodeJs from "@/components/technologies/NodeJs";
-import Prisma from "@/components/technologies/Prisma";
 import PostgreSQL from "@/components/technologies/PostgreSQL";
-import Vercel from "@/components/technologies/Vercel";
 import NextJs from "@/components/technologies/NextJs";
 import MongoDB from "@/components/technologies/MongoDB";
 import Html from "@/components/technologies/Html";
@@ -16,9 +13,6 @@ import Zustand from "@/components/technologies/Zustand";
 import Python from "@/components/technologies/Python";
 import LangGraph from "@/components/technologies/LangGraph";
 import FastAPI from "@/components/technologies/FastAPI";
-import Git from "@/components/technologies/Git";
-import OpenAi from "@/components/technologies/OpenAi";
-import { Terminal, Code } from "lucide-react";
 
 
 export interface Technology {

@@ -1,4 +1,3 @@
-import { HeroConfig } from "./Hero";
 
 export interface PageMeta {
     title: string;

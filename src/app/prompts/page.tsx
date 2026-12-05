@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useMemo } from "react";
+import { useState, useMemo, useSyncExternalStore } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import {
   Search,
@@ -356,18 +356,20 @@ function PromptDetail({
 /* ──────────────────────────────────────────────
    Main page
 ──────────────────────────────────────────────── */
+const subscribeNoop = () => () => {};
+
 export default function PromptsPage() {
-  const [prompts, setPrompts] = useState<Prompt[]>([]);
-  const [mounted, setMounted] = useState(false);
+  // Prompts live in localStorage, so read them only after hydration.
+  const mounted = useSyncExternalStore(
+    subscribeNoop,
+    () => true,
+    () => false
+  );
+  const prompts = useMemo<Prompt[]>(() => (mounted ? getPrompts() : []), [mounted]);
   const [search, setSearch] = useState("");
   const [activeCategory, setActiveCategory] = useState<PromptCategory | "All">("All");
   const [filterOpen, setFilterOpen] = useState(false);
   const [selectedPrompt, setSelectedPrompt] = useState<Prompt | null>(null);
-
-  useEffect(() => {
-    setPrompts(getPrompts());
-    setMounted(true);
-  }, []);
 
   const allCategories: (PromptCategory | "All")[] = ["All", ...CATEGORIES];
 
