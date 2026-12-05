@@ -6,7 +6,6 @@ import { useState } from "react";
 
 import { ThemeToggleButton } from "@/components/common/ThemeSwitch";
 import { cn } from "@/lib/utils";
-import Logo from "@/components/svgs/Logo";
 
 const navLinks = [
   // { href: "/about", label: "About" },

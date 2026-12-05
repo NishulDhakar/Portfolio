@@ -16,8 +16,8 @@ export default function Quote() {
                 </div>
                 <div className="relative z-10 max-w-4xl px-6 pt-6 text-center">
                     <p className="font-space-grotesk italic text-[22px] md:text-3xl text-black dark:text-white leading-tight tracking-tight">
-                        "{quote.quote.slice(0, 41)} <br />
-                        {quote.quote.slice(41, quote.quote.length)}"
+                        &ldquo;{quote.quote.slice(0, 41)} <br />
+                        {quote.quote.slice(41, quote.quote.length)}&rdquo;
                     </p>
                 </div>
                 <div className="mt-8">
