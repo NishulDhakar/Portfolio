@@ -13,9 +13,9 @@ const navLinks = [
   { href: "/projects", label: "Projects" },
   { href: "/blogs", label: "Blogs" },
   // { href: "/prompts", label: "Prompts" },
-  { href: "/books", label: "Books" },
-  { href: "/movies", label: "Movies" },
-  { href: "/favourite", label: "Favourites" },
+  // { href: "/books", label: "Books" },
+  // { href: "/movies", label: "Movies" },
+  // { href: "/favourite", label: "Favourites" },
 ];
 
 export default function Navbar() {
