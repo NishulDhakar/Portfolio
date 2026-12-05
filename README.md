@@ -2,9 +2,13 @@
 
 <img width="1920" height="1080" alt="shot 1x" src="https://github.com/user-attachments/assets/06423a7d-8e58-4c1f-ae0d-f8268533d3ac" />
 
-My personal portfolio, live at **[nishul.dev](https://www.nishul.dev/)**.
 
-It covers my work experience, projects, blog posts, resume, a GitHub contribution graph, and a few extra pages (books, favourites, prompts).
+## It covers
+- work experience, 
+- projects, 
+- blog posts, 
+- resume, 
+- a GitHub contribution graph
 
 ## Tech stack
 
