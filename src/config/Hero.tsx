@@ -3,7 +3,7 @@ import { TwitterIcon } from "@/components/svgs/Twitter";
 import { LinkedinIcon } from "@/components/svgs/Linkdedin";
 import { AtSignIcon } from "@/components/svgs/Mail";
 import { TelegramIcon } from "@/components/svgs/Telegram";
-import { CalendarIcon, Instagram } from "lucide-react";
+import { Instagram } from "lucide-react";
 
 export const HeroConfig = {
     badge: '/assets/india-badge.png',

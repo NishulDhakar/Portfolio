@@ -2,11 +2,13 @@
 
 import { cn } from "@/lib/utils";
 import { useTheme } from "next-themes";
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useSyncExternalStore } from "react";
 
 import { MoonIcon } from "../svgs/Moon";
 import { SunIcon } from "../svgs/Sun";
 import { Button } from "../ui/button";
+
+const subscribeNoop = () => () => {};
 
 export const useThemeToggle = ({
   variant = 'circle',
@@ -21,21 +23,20 @@ export const useThemeToggle = ({
 } = {}) => {
   const { theme, setTheme, resolvedTheme } = useTheme();
 
-  const [isDark, setIsDark] = useState(false);
-
-  useEffect(() => {
-    setIsDark(resolvedTheme === 'dark');
-  }, [resolvedTheme]);
+  // Only trust resolvedTheme after hydration to avoid a server/client mismatch.
+  const mounted = useSyncExternalStore(
+    subscribeNoop,
+    () => true,
+    () => false
+  );
+  const isDark = mounted && resolvedTheme === 'dark';
 
   const styleId = 'theme-transition-styles';
 
-  const updateStyles = useCallback((css: string, name: string) => {
+  const updateStyles = useCallback((css: string) => {
     if (typeof window === 'undefined') return;
 
     let styleElement = document.getElementById(styleId) as HTMLStyleElement;
-
-    console.log('style ELement', styleElement);
-    console.log('name', name);
 
     if (!styleElement) {
       styleElement = document.createElement('style');
@@ -45,25 +46,21 @@ export const useThemeToggle = ({
 
     styleElement.textContent = css;
 
-    console.log('content updated');
   }, []);
 
   const toggleTheme = useCallback(() => {
-    setIsDark(!isDark);
-
     // Play sound effect
     if (typeof window !== 'undefined') {
       const audio = new Audio('/sounds/theme.mp3');
       audio.volume = 0.3; // Adjust volume (0.0 to 1.0)
-      audio.play().catch((error) => {
-        // Handle autoplay restrictions silently
-        console.log('Audio playback failed:', error);
+      audio.play().catch(() => {
+        // Ignore autoplay restrictions
       });
     }
 
     const animation = createAnimation(variant, start, blur, gifUrl);
 
-    updateStyles(animation.css, animation.name);
+    updateStyles(animation.css);
 
     if (typeof window === 'undefined') return;
 
@@ -85,16 +82,12 @@ export const useThemeToggle = ({
     blur,
     gifUrl,
     updateStyles,
-    isDark,
-    setIsDark,
   ]);
 
   const setCrazyLightTheme = useCallback(() => {
-    setIsDark(false);
-
     const animation = createAnimation(variant, start, blur, gifUrl);
 
-    updateStyles(animation.css, animation.name);
+    updateStyles(animation.css);
 
     if (typeof window === 'undefined') return;
 
@@ -108,14 +101,12 @@ export const useThemeToggle = ({
     }
 
     document.startViewTransition(switchTheme);
-  }, [setTheme, variant, start, blur, gifUrl, updateStyles, setIsDark]);
+  }, [setTheme, variant, start, blur, gifUrl, updateStyles]);
 
   const setCrazyDarkTheme = useCallback(() => {
-    setIsDark(true);
-
     const animation = createAnimation(variant, start, blur, gifUrl);
 
-    updateStyles(animation.css, animation.name);
+    updateStyles(animation.css);
 
     if (typeof window === 'undefined') return;
 
@@ -129,11 +120,10 @@ export const useThemeToggle = ({
     }
 
     document.startViewTransition(switchTheme);
-  }, [setTheme, variant, start, blur, gifUrl, updateStyles, setIsDark]);
+  }, [setTheme, variant, start, blur, gifUrl, updateStyles]);
 
   return {
     isDark,
-    setIsDark,
     toggleTheme,
     setCrazyLightTheme,
     setCrazyDarkTheme,

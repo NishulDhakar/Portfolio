@@ -1,4 +1,3 @@
-import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardFooter, CardHeader } from "../ui/card";
 import { Blogs } from "@/config/Blog";
 import { Link } from "next-view-transitions";
